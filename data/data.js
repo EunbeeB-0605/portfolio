@@ -83,7 +83,8 @@ window.PORTFOLIO = {
           "type": "beyound",
           "src": "assets/sample/sample-proto.bpt"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "p02",
