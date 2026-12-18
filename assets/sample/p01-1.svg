@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1d5c"/><stop offset="1" stop-color="#7a3cff"/></linearGradient></defs>
+<rect width="1400" height="900" fill="url(#g)"/>
+<g opacity=".12" fill="#fff"><circle cx="0" cy="0" r="8"/><circle cx="137" cy="89" r="18"/><circle cx="274" cy="178" r="28"/><circle cx="411" cy="267" r="38"/><circle cx="548" cy="356" r="8"/><circle cx="685" cy="445" r="18"/><circle cx="822" cy="534" r="28"/><circle cx="959" cy="623" r="38"/><circle cx="1096" cy="712" r="8"/><circle cx="1233" cy="801" r="18"/><circle cx="1370" cy="890" r="28"/><circle cx="107" cy="79" r="38"/><circle cx="244" cy="168" r="8"/><circle cx="381" cy="257" r="18"/></g>
+<rect x="307.99999999999994" y="171" width="784.0000000000001" height="558" rx="44.64" fill="#fff" opacity=".95"/>
+<rect x="307.99999999999994" y="171" width="784.0000000000001" height="100.44" rx="44.64" fill="#7a3cff"/>
+<rect x="307.99999999999994" y="226.8" width="784.0000000000001" height="44.64" fill="#7a3cff"/>
+<text x="700" y="237.95999999999998" font-family="Arial, sans-serif" font-weight="700" font-size="39.06" fill="#fff" text-anchor="middle">로비 UI 리뉴얼</text>
+<rect x="386.4" y="327.24" width="627.2000000000002" height="167.4" rx="22.32" fill="#ffd23f" opacity=".55"/>
+<text x="700" y="427.68" font-family="Arial, sans-serif" font-size="30.69" fill="#2b1d5c" text-anchor="middle">Main Image 1400 × 900</text>
+<rect x="370.71999999999997" y="583.9200000000001" width="297.9200000000001" height="72.54" rx="36.27" fill="#ddd"/>
+<rect x="731.36" y="583.9200000000001" width="297.9200000000001" height="72.54" rx="36.27" fill="#7a3cff"/>
+</svg>

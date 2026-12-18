@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1600" viewBox="0 0 1400 1600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5c1d2b"/><stop offset="1" stop-color="#ff5470"/></linearGradient></defs>
+<rect width="1400" height="1600" fill="url(#g)"/>
+<g opacity=".12" fill="#fff"><circle cx="0" cy="0" r="8"/><circle cx="137" cy="89" r="18"/><circle cx="274" cy="178" r="28"/><circle cx="411" cy="267" r="38"/><circle cx="548" cy="356" r="8"/><circle cx="685" cy="445" r="18"/><circle cx="822" cy="534" r="28"/><circle cx="959" cy="623" r="38"/><circle cx="1096" cy="712" r="8"/><circle cx="1233" cy="801" r="18"/><circle cx="1370" cy="890" r="28"/><circle cx="107" cy="979" r="38"/><circle cx="244" cy="1068" r="8"/><circle cx="381" cy="1157" r="18"/></g>
+<rect x="307.99999999999994" y="304" width="784.0000000000001" height="992" rx="79.36" fill="#fff" opacity=".95"/>
+<rect x="307.99999999999994" y="304" width="784.0000000000001" height="178.56" rx="79.36" fill="#ff5470"/>
+<rect x="307.99999999999994" y="403.2" width="784.0000000000001" height="79.36" fill="#ff5470"/>
+<text x="700" y="423.03999999999996" font-family="Arial, sans-serif" font-weight="700" font-size="69.44000000000001" fill="#fff" text-anchor="middle">개인작 · 판타지 인벤토리 · 상세</text>
+<rect x="386.4" y="581.76" width="627.2000000000002" height="297.59999999999997" rx="39.68" fill="#ffe3a3" opacity=".55"/>
+<text x="700" y="760.3199999999999" font-family="Arial, sans-serif" font-size="54.56" fill="#5c1d2b" text-anchor="middle">Detail 1400 × 1600</text>
+<rect x="370.71999999999997" y="1038.08" width="297.9200000000001" height="128.96" rx="64.48" fill="#ddd"/>
+<rect x="731.36" y="1038.08" width="297.9200000000001" height="128.96" rx="64.48" fill="#ff5470"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="632" viewBox="0 0 808 632">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5c1d2b"/><stop offset="1" stop-color="#ff5470"/></linearGradient></defs>
+<rect width="808" height="632" fill="url(#g)"/>
+<g opacity=".12" fill="#fff"><circle cx="0" cy="0" r="8"/><circle cx="137" cy="89" r="18"/><circle cx="274" cy="178" r="28"/><circle cx="411" cy="267" r="38"/><circle cx="548" cy="356" r="8"/><circle cx="685" cy="445" r="18"/><circle cx="14" cy="534" r="28"/><circle cx="151" cy="623" r="38"/><circle cx="288" cy="80" r="8"/><circle cx="425" cy="169" r="18"/><circle cx="562" cy="258" r="28"/><circle cx="699" cy="347" r="38"/><circle cx="28" cy="436" r="8"/><circle cx="165" cy="525" r="18"/></g>
+<rect x="177.76" y="120.08000000000001" width="452.48" height="391.84" rx="31.347199999999997" fill="#fff" opacity=".95"/>
+<rect x="177.76" y="120.08000000000001" width="452.48" height="70.5312" rx="31.347199999999997" fill="#ff5470"/>
+<rect x="177.76" y="159.264" width="452.48" height="31.347199999999997" fill="#ff5470"/>
+<text x="404" y="167.1008" font-family="Arial, sans-serif" font-weight="700" font-size="27.428800000000003" fill="#fff" text-anchor="middle">전투 HUD</text>
+<rect x="223.00799999999998" y="229.79520000000002" width="361.98400000000004" height="117.55199999999999" rx="15.673599999999999" fill="#ffe3a3" opacity=".55"/>
+<text x="404" y="300.32640000000004" font-family="Arial, sans-serif" font-size="21.551199999999998" fill="#5c1d2b" text-anchor="middle">Thumbnail 808 × 632</text>
+<rect x="213.95839999999998" y="410.0416" width="171.94240000000002" height="50.9392" rx="25.4696" fill="#ddd"/>
+<rect x="422.0992" y="410.0416" width="171.94240000000002" height="50.9392" rx="25.4696" fill="#ff5470"/>
+</svg>
