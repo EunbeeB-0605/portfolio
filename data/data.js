@@ -35,6 +35,10 @@ window.PORTFOLIO = {
     {
       "name": "Unreal Engine",
       "icon": "assets/sample/skill-ue.svg"
+    },
+    {
+      "name": "Unity",
+      "icon": "assets/sample/skill-un.svg"
     }
   ],
   "tabs": [
