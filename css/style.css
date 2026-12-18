@@ -34,13 +34,8 @@ ul { list-style: none; }
   align-items: start;
 }
 
-/* ── 좌측 프로필 ── */
+/* ── 좌측 프로필 (페이지와 함께 스크롤) ── */
 .profile {
-  position: sticky;
-  top: var(--pad);
-  max-height: calc(100vh - var(--pad) * 2);
-  overflow-y: auto;
-  scrollbar-width: thin;
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 36px 28px 32px;
@@ -168,7 +163,7 @@ ul { list-style: none; }
 @media (max-width: 860px) {
   :root { --pad: 20px; --gap: 14px; --cols: 2; }
   .page { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .profile { position: static; max-height: none; overflow: visible; padding: 28px 22px; }
+  .profile { padding: 28px 22px; }
   .profile-head { display: flex; align-items: center; gap: 18px; text-align: left; }
   .avatar { width: 80px; height: 80px; margin: 0; flex: none; }
   .name { font-size: 21px; }
