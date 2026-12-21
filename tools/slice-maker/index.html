@@ -2,6 +2,11 @@
 <html lang="ko" style="--accent:#a3bdfb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="큰 UI 배경에서 반복 가능한 영역을 줄여, 게임용 슬라이스 PNG를 만드는 Windows 도구."><title>Slice Maker | 백은비</title><link rel="stylesheet" href="../style.css"></head>
 <body><header class="top"><a class="back" href="../../#tools">← 포트폴리오</a><span class="brand">TOOL STUDY / 05</span></header>
 <main><section class="hero"><div><div class="eyebrow">WINDOWS UTILITY / TEXTURE</div><h1>Slice Maker</h1><p class="intro">큰 UI 배경에서 반복 가능한 영역을 줄여, 게임용 슬라이스 PNG를 만드는 Windows 도구.</p><p class="meta">백은비 · AI 협업 제작 · 2026</p></div><img class="poster" src="cover.svg" width="808" height="632" alt=""></section>
+<section class="live-example" aria-labelledby="screen-heading">
+<h2 id="screen-heading">실제 실행 화면</h2>
+<figure class="capture"><a href="actual-screen.jpg" aria-label="실행 화면 원본 보기"><img src="actual-screen.jpg" alt="Slice Maker에서 25슬라이스 결과를 미리 보는 화면" width="1268" height="814" loading="lazy"></a>
+<figcaption>예제 텍스처를 640 × 300 px에서 312 × 244 px로 줄이고 고정 영역을 확인한 화면.</figcaption></figure>
+</section>
 <figure class="workflow"><img src="workflow.svg" width="984" height="350" alt="SOURCE ART → TRIM REPEATS → EXPORT PNG"><figcaption>핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다.</figcaption></figure>
 <div class="details"><section><span class="num">01</span><h2>만든 이유</h2><p>긴 툴팁 배경을 원본 크기 그대로 저장하는 대신, 모서리와 중심 장식을 유지하면서 늘려 쓸 부분만 남긴 작은 텍스처가 필요했습니다.</p></section><section><span class="num">02</span><h2>사용 흐름</h2><p>9·25 슬라이스를 선택하고 고정 여백과 가운데 영역을 지정합니다. 원본과 결과를 비교하며 최종 크기를 확인합니다.</p></section><section><span class="num">03</span><h2>결과물</h2><p>슬라이스용 PNG를 저장합니다. 9 슬라이스는 Unreal Brush Margin 값도 복사할 수 있어 엔진에 입력할 여백을 따로 계산하지 않아도 됩니다.</p></section></div></main>
 <footer><span>백은비 · Game UI Artist</span><a href="../reflibrary/">RefLibrary →</a></footer></body></html>
