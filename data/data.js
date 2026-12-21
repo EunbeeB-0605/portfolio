@@ -49,6 +49,10 @@ window.PORTFOLIO = {
     {
       "id": "personal",
       "name": "개인"
+    },
+    {
+      "id": "tools",
+      "name": "제작 툴"
     }
   ],
   "projects": [
@@ -231,6 +235,114 @@ window.PORTFOLIO = {
         {
           "type": "image",
           "src": "assets/sample/p09-2.svg"
+        }
+      ]
+    },
+    {
+      "id": "tool-beyound",
+      "tab": "tools",
+      "title": "Beyound",
+      "year": "2026",
+      "cover": "tools/beyound/cover.svg",
+      "page": "tools/beyound/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "인터넷 연결 없이 UI 시안을 만들고 프로토타입으로 전달하는 Windows용 디자인 편집기."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/workflow.svg"
+        }
+      ]
+    },
+    {
+      "id": "tool-color-tint",
+      "tab": "tools",
+      "title": "Color Tint",
+      "year": "2026",
+      "cover": "tools/color-tint/cover.svg",
+      "page": "tools/color-tint/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "같은 아이콘의 실루엣을 유지하며 상태나 테마별 색상 버전을 만드는 Figma 플러그인."
+        },
+        {
+          "type": "image",
+          "src": "tools/color-tint/workflow.svg"
+        }
+      ]
+    },
+    {
+      "id": "tool-image-vectorizer",
+      "tab": "tools",
+      "title": "Image Vectorizer",
+      "year": "2026",
+      "cover": "tools/image-vectorizer/cover.svg",
+      "page": "tools/image-vectorizer/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "PNG 아이콘을 픽셀 계단이 덜 보이는 편집 가능한 벡터 경로로 바꾸는 Figma 플러그인."
+        },
+        {
+          "type": "image",
+          "src": "tools/image-vectorizer/workflow.svg"
+        }
+      ]
+    },
+    {
+      "id": "tool-vector-image-slicer",
+      "tab": "tools",
+      "title": "Vector & Image Slicer",
+      "year": "2026",
+      "cover": "tools/vector-image-slicer/cover.svg",
+      "page": "tools/vector-image-slicer/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "프레임에서 고정할 장식과 늘어날 영역을 나눠, 크기가 달라져도 형태가 유지되도록 만드는 Figma 플러그인."
+        },
+        {
+          "type": "image",
+          "src": "tools/vector-image-slicer/workflow.svg"
+        }
+      ]
+    },
+    {
+      "id": "tool-slice-maker",
+      "tab": "tools",
+      "title": "Slice Maker",
+      "year": "2026",
+      "cover": "tools/slice-maker/cover.svg",
+      "page": "tools/slice-maker/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "큰 UI 배경에서 반복 가능한 영역을 줄여, 게임용 슬라이스 PNG를 만드는 Windows 도구."
+        },
+        {
+          "type": "image",
+          "src": "tools/slice-maker/workflow.svg"
+        }
+      ]
+    },
+    {
+      "id": "tool-reflibrary",
+      "tab": "tools",
+      "title": "RefLibrary",
+      "year": "2026",
+      "cover": "tools/reflibrary/cover.svg",
+      "page": "tools/reflibrary/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "이미지와 영상 레퍼런스를 로컬에 모아 두고, 기억나는 키워드만으로 다시 찾는 Windows 라이브러리."
+        },
+        {
+          "type": "image",
+          "src": "tools/reflibrary/workflow.svg"
         }
       ]
     }

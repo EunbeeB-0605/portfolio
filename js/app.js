@@ -82,11 +82,14 @@
   }
 
   // ── 썸네일 그리드 ──
+  const isToolPage = page => typeof page === 'string' && /^tools\/[a-z0-9-]+\/$/.test(page);
   function renderGrid() {
     const list = (D.projects || []).filter(p => p.tab === currentTab && !p.hidden);
     $('grid').replaceChildren(...(list.length ? list.map(p =>
       el('li', null,
-        el('button', { class: 'card', onclick: () => openProject(p.id) },
+        el(isToolPage(p.page) ? 'a' : 'button', isToolPage(p.page)
+          ? { class: 'card', href: p.page, style: 'color:inherit;text-decoration:none' }
+          : { class: 'card', onclick: () => openProject(p.id) },
           el('div', { class: 'thumb' }, media(coverOf(p), p.title, true)),
           el('div', { class: 'meta' },
             el('span', { class: 'title', text: p.title || '' }),
@@ -165,6 +168,8 @@
   const start = decodeURIComponent(location.hash.slice(1));
   if (start) {
     const p = (D.projects || []).find(x => x.id === start);
-    if (p) { currentTab = p.tab; renderTabs(); renderGrid(); showProject(start); }
+    if (start === 'tools' && (D.tabs || []).some(t => t.id === 'tools')) { currentTab = 'tools'; renderTabs(); renderGrid(); }
+    else if (p && isToolPage(p.page)) location.replace(p.page);
+    else if (p) { currentTab = p.tab; renderTabs(); renderGrid(); showProject(start); }
   }
 })();
