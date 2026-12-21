@@ -82,14 +82,11 @@
   }
 
   // ── 썸네일 그리드 ──
-  const isToolPage = page => typeof page === 'string' && /^tools\/[a-z0-9-]+\/$/.test(page);
   function renderGrid() {
     const list = (D.projects || []).filter(p => p.tab === currentTab && !p.hidden);
     $('grid').replaceChildren(...(list.length ? list.map(p =>
       el('li', null,
-        el(isToolPage(p.page) ? 'a' : 'button', isToolPage(p.page)
-          ? { class: 'card', href: p.page, style: 'color:inherit;text-decoration:none' }
-          : { class: 'card', onclick: () => openProject(p.id) },
+        el('button', { class: 'card', onclick: e => openProject(p.id, e.currentTarget) },
           el('div', { class: 'thumb' }, media(coverOf(p), p.title, true)),
           el('div', { class: 'meta' },
             el('span', { class: 'title', text: p.title || '' }),
@@ -120,9 +117,10 @@
         : el('div', { class: 'block-proto-empty', text: 'Beyound 프로토(.bpt)가 들어갈 자리\n직접 눌러서 조작해 볼 수 있습니다' }));
       return box;
     }
-    return media(b.src, '', true);
+    return media(b.src, b.alt || '', true);
   }
 
+  let opener = null;
   function showProject(id) {
     const p = (D.projects || []).find(x => x.id === id);
     if (!p) return false;
@@ -142,15 +140,20 @@
     viewer.hidden = true;
     body.replaceChildren(); // 재생 중인 영상 정리
     document.body.classList.remove('lock');
+    if (opener && opener.isConnected) opener.focus({ preventScroll: true });
+    opener = null;
   }
 
   // 주소에 #프로젝트ID 를 남겨 링크로 공유하고, 뒤로 가기로 닫히게 함
-  function openProject(id) {
-    if (showProject(id)) history.pushState({ project: id }, '', '#' + encodeURIComponent(id));
+  function openProject(id, trigger) {
+    if (showProject(id)) {
+      opener = trigger;
+      history.pushState({ project: id }, '', '#' + encodeURIComponent(id));
+    }
   }
   function closeProject() {
     if (history.state && history.state.project) history.back();
-    else { hideProject(); history.replaceState(null, '', location.pathname + location.search); }
+    else { hideProject(); history.replaceState(null, '', location.pathname + location.search + (currentTab === 'tools' ? '#tools' : '')); }
   }
   window.addEventListener('popstate', () => {
     const id = decodeURIComponent(location.hash.slice(1));
@@ -169,7 +172,6 @@
   if (start) {
     const p = (D.projects || []).find(x => x.id === start);
     if (start === 'tools' && (D.tabs || []).some(t => t.id === 'tools')) { currentTab = 'tools'; renderTabs(); renderGrid(); }
-    else if (p && isToolPage(p.page)) location.replace(p.page);
     else if (p) { currentTab = p.tab; renderTabs(); renderGrid(); showProject(start); }
   }
 })();

@@ -252,7 +252,33 @@ window.PORTFOLIO = {
         },
         {
           "type": "image",
-          "src": "tools/beyound/workflow.svg"
+          "src": "tools/beyound/actual-screen.jpg",
+          "alt": "두 화면을 나란히 배치한 Beyound 편집기"
+        },
+        {
+          "type": "text",
+          "text": "새로 만든 관측소 데모를 프레임 두 개로 열고, 레이어와 속성 패널을 함께 본 화면."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n클라우드나 계정 없이도 와이어프레임부터 상호작용 시안까지 한 작업 파일에서 다루고 싶었습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n프레임·오토 레이아웃·레이아웃 그리드로 화면을 구성하고, 벡터 편집과 컴포넌트 인스턴스로 반복 요소를 관리합니다. 작업은 로컬 .beyound 파일에 저장합니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n편집본과 검토본을 분리했습니다. PNG·SVG·PDF로 내보내거나 .bpt 프로토타입을 전용 뷰어에서 검토할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/workflow.svg",
+          "alt": "FRAME LAYOUT → COMPONENT REUSE → PROTOTYPE REVIEW"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
       ]
     },
@@ -270,7 +296,33 @@ window.PORTFOLIO = {
         },
         {
           "type": "image",
-          "src": "tools/color-tint/workflow.svg"
+          "src": "tools/color-tint/actual-screen.jpg",
+          "alt": "원본 아이콘과 Color Tint 색상 미리보기"
+        },
+        {
+          "type": "text",
+          "text": "Figma에서 같은 아이콘에 곱하기 모드를 적용하기 전 색상을 미리 본 화면."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n상태마다 아이콘을 다시 그리지 않고, 같은 리소스를 바탕으로 서로 다른 컬러 처리를 빠르게 비교하고 싶었습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n레이어를 선택하고 곱하기·색 덮기·컬러라이즈 중 하나를 적용합니다. 강도와 알파를 조절하면서 미리보기에서 비교할 수 있습니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n결과를 별도 레이어로 만들어 원본을 남길 수 있습니다. 벡터·텍스트·그룹을 이미지로 처리할 때는 래스터 배율을 선택합니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/color-tint/workflow.svg",
+          "alt": "ORIGINAL → MULTIPLY → COLORIZE"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
       ]
     },
@@ -288,7 +340,33 @@ window.PORTFOLIO = {
         },
         {
           "type": "image",
-          "src": "tools/image-vectorizer/workflow.svg"
+          "src": "tools/image-vectorizer/actual-screen.jpg",
+          "alt": "Figma에서 원본과 벡터 윤곽을 비교하는 화면"
+        },
+        {
+          "type": "text",
+          "text": "분홍색 윤곽선을 원본 PNG에 겹쳐 확인한 뒤, 편집 가능한 벡터를 생성했습니다."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n자동 추적 결과에 픽셀 계단이 많이 남으면, 작은 아이콘도 확대했을 때 외곽이 지글거려 수동 정리가 필요했습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n투명 경계를 픽셀 사이에서 보간하고 곡선을 베지어로 맞춥니다. 작은 구멍과 분리된 윤곽을 보존하면서 정밀도·모서리·노이즈 제거를 조정할 수 있습니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n원본에 윤곽을 겹쳐 비교한 뒤 벡터를 별도 생성합니다. 단색이나 소수 색상의 아이콘에 적합하고, 사진이나 복잡한 그라데이션은 색면으로 단순화됩니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/image-vectorizer/workflow.svg",
+          "alt": "PIXEL EDGE → CURVE FIT → EDITABLE PATH"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
       ]
     },
@@ -306,7 +384,33 @@ window.PORTFOLIO = {
         },
         {
           "type": "image",
-          "src": "tools/vector-image-slicer/workflow.svg"
+          "src": "tools/vector-image-slicer/actual-screen.jpg",
+          "alt": "Figma 플러그인의 25슬라이스 고정·늘림 가이드"
+        },
+        {
+          "type": "text",
+          "text": "원본 프레임 옆에서 행·열의 고정 영역과 늘어나는 영역을 25개 칸으로 확인한 화면."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n배경을 통째로 늘리면 테두리와 모서리 장식까지 같이 변형됩니다. 고정 영역과 늘어날 영역을 디자인 단계에서 구분하고 싶었습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n이미지나 벡터를 선택한 뒤 3·9·25 슬라이스 프리셋에서 시작합니다. 행·열을 추가해 띠 너비와 고정·늘이기 여부를 지정하고 가이드를 미리 봅니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n결과를 Figma 컴포넌트로 만들 수 있습니다. 조각을 수정하거나 필요할 때 원본으로 되돌리는 흐름도 마련했습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/vector-image-slicer/workflow.svg",
+          "alt": "SET GUIDES → PIN DETAILS → RESIZE"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
       ]
     },
@@ -324,7 +428,33 @@ window.PORTFOLIO = {
         },
         {
           "type": "image",
-          "src": "tools/slice-maker/workflow.svg"
+          "src": "tools/slice-maker/actual-screen.jpg",
+          "alt": "Slice Maker에서 25슬라이스 결과를 미리 보는 화면"
+        },
+        {
+          "type": "text",
+          "text": "예제 텍스처를 640 × 300 px에서 312 × 244 px로 줄이고 고정 영역을 확인한 화면."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n긴 툴팁 배경을 원본 크기 그대로 저장하는 대신, 모서리와 중심 장식을 유지하면서 늘려 쓸 부분만 남긴 작은 텍스처가 필요했습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n9·25 슬라이스를 선택하고 고정 여백과 가운데 영역을 지정합니다. 원본과 결과를 비교하며 최종 크기를 확인합니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n슬라이스용 PNG를 저장합니다. 9 슬라이스는 Unreal Brush Margin 값도 복사할 수 있어 엔진에 입력할 여백을 따로 계산하지 않아도 됩니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/slice-maker/workflow.svg",
+          "alt": "SOURCE ART → TRIM REPEATS → EXPORT PNG"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
       ]
     },
@@ -342,7 +472,33 @@ window.PORTFOLIO = {
         },
         {
           "type": "image",
-          "src": "tools/reflibrary/workflow.svg"
+          "src": "tools/reflibrary/actual-screen.jpg",
+          "alt": "RefLibrary의 키워드와 예제 레퍼런스 갤러리"
+        },
+        {
+          "type": "text",
+          "text": "직접 만든 예제 이미지 6개를 등록하고 키워드 목록과 갤러리를 확인한 화면."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n폴더 이름만으로는 하나의 이미지가 어떤 재질·색·화면 구성의 레퍼런스였는지 다시 찾기 어려웠습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n검색과 등록을 한 창으로 묶었습니다. 드래그 앤 드롭·붙여넣기·파일 선택으로 등록하고, 여러 키워드의 하나 이상 일치 또는 정확히 하나만 일치 조건으로 검색합니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n큰 썸네일과 원본 보기를 제공하며 GIF·WebP도 관리합니다. MP4·AVI를 등록할 수 있고, 앱에서 재생할 수 없는 영상은 저장한 뒤 외부 플레이어로 열 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/reflibrary/workflow.svg",
+          "alt": "COLLECT → TAG → SEARCH"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
       ]
     }
