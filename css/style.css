@@ -190,3 +190,47 @@ ul { list-style: none; }
   .title { font-size: 13px; }
   .year { font-size: 12px; }
 }
+
+
+/* Tool introductions use the same viewer and close control as other projects. */
+.tool-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .96fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 76px);
+  width: min(100%, 1180px);
+  margin: 0 auto 42px;
+  padding: clamp(36px, 6vh, 82px) 0 clamp(32px, 5vh, 66px);
+  color: #f5f6fa;
+  border-bottom: 1px solid #ffffff2b;
+}
+.tool-hero-kicker {
+  color: #bcc8f7;
+  font-size: 12px;
+  letter-spacing: .14em;
+  font-weight: 750;
+}
+.tool-hero h2 {
+  margin: 17px 0 22px;
+  font-size: clamp(40px, 6.45vw, 90px);
+  line-height: 1;
+  letter-spacing: -.065em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.tool-hero-intro {
+  max-width: 34ch;
+  margin: 0;
+  color: #e0e4ee;
+  font-size: clamp(16px, 2vw, 21px);
+  line-height: 1.7;
+  word-break: keep-all;
+}
+.tool-hero-credit { margin: 24px 0 0; font-size: 13px; color: #b9becb; }
+.tool-hero-cover { aspect-ratio: 808 / 632; overflow: hidden; border: 1px solid #ffffff2b; border-radius: 16px; }
+.tool-hero-cover img, .tool-hero-cover video { width: 100%; height: 100%; display: block; object-fit: cover; }
+@media (max-width: 720px) {
+  .tool-hero { grid-template-columns: 1fr; gap: 24px; margin-bottom: 28px; padding: 26px 0 30px; }
+  .tool-hero h2 { margin: 13px 0 14px; }
+  .tool-hero-credit { margin-top: 16px; }
+}

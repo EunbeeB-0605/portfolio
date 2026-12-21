@@ -124,11 +124,22 @@
   function showProject(id) {
     const p = (D.projects || []).find(x => x.id === id);
     if (!p) return false;
-    body.replaceChildren(
-      el('header', { class: 'viewer-head' },
-        el('h2', { text: p.title || '' }),
-        p.year ? el('span', { text: p.year }) : null),
-      el('div', { class: 'blocks' }, (p.blocks || []).map(block)));
+    const blocks = p.blocks || [];
+    const tool = p.heroKicker && coverOf(p);
+    const intro = tool && blocks[0] && blocks[0].type === 'text' ? blocks[0].text : '';
+    const headline = tool
+      ? el('header', { class: 'tool-hero' },
+          el('div', { class: 'tool-hero-copy' },
+            el('div', { class: 'tool-hero-kicker', text: p.heroKicker }),
+            el('h2', { text: p.title || '' }),
+            intro ? el('p', { class: 'tool-hero-intro', text: intro }) : null,
+            el('p', { class: 'tool-hero-credit', text: ['백은비', 'AI 협업 제작', p.year].filter(Boolean).join(' · ') })),
+          el('div', { class: 'tool-hero-cover' }, media(coverOf(p), '', false)))
+      : el('header', { class: 'viewer-head' },
+          el('h2', { text: p.title || '' }),
+          p.year ? el('span', { text: p.year }) : null);
+    body.replaceChildren(headline,
+      el('div', { class: 'blocks' }, (intro ? blocks.slice(1) : blocks).map(block)));
     viewer.hidden = false;
     viewer.scrollTop = 0;
     document.body.classList.add('lock');

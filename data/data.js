@@ -280,7 +280,8 @@ window.PORTFOLIO = {
           "type": "text",
           "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
-      ]
+      ],
+      "heroKicker": "OFFLINE DESIGN EDITOR"
     },
     {
       "id": "tool-color-tint",
@@ -324,7 +325,8 @@ window.PORTFOLIO = {
           "type": "text",
           "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
-      ]
+      ],
+      "heroKicker": "FIGMA PLUGIN / COLOR"
     },
     {
       "id": "tool-image-vectorizer",
@@ -368,7 +370,8 @@ window.PORTFOLIO = {
           "type": "text",
           "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
-      ]
+      ],
+      "heroKicker": "FIGMA PLUGIN / VECTOR"
     },
     {
       "id": "tool-vector-image-slicer",
@@ -412,7 +415,8 @@ window.PORTFOLIO = {
           "type": "text",
           "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
-      ]
+      ],
+      "heroKicker": "FIGMA PLUGIN / LAYOUT"
     },
     {
       "id": "tool-slice-maker",
@@ -456,7 +460,8 @@ window.PORTFOLIO = {
           "type": "text",
           "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
-      ]
+      ],
+      "heroKicker": "WINDOWS UTILITY / TEXTURE"
     },
     {
       "id": "tool-reflibrary",
@@ -500,7 +505,8 @@ window.PORTFOLIO = {
           "type": "text",
           "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
         }
-      ]
+      ],
+      "heroKicker": "OFFLINE MEDIA LIBRARY"
     }
   ]
 };
