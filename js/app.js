@@ -107,7 +107,7 @@
   });
 
   function block(b) {
-    if (b.type === 'text') return el('div', { class: 'block-text', text: b.text || '' });
+    if (b.type === 'text') return el(b.section ? 'h3' : 'div', { class: b.section ? 'block-section' : 'block-text', text: b.text || '' });
     if (b.type === 'beyound') {
       // 크기를 적어 두지 않았으면 ProtoViewer 가 알려 주는 프로토 화면 크기로 비율을 맞춤
       const fixed = +b.width > 0 && +b.height > 0;

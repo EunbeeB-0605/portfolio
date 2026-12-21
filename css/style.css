@@ -234,3 +234,5 @@ ul { list-style: none; }
   .tool-hero h2 { margin: 13px 0 14px; }
   .tool-hero-credit { margin-top: 16px; }
 }
+
+.block-section{margin:46px 0 0;padding:36px 24px 0;border-top:1px solid #ffffff2b;color:#f5f6fa;font-size:clamp(24px,3.5vw,43px);letter-spacing:-.035em}.block-section:first-child{margin-top:0}.block-section+.block-text{padding-top:14px;text-align:left}
