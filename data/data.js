@@ -363,132 +363,95 @@ window.PORTFOLIO = {
       "tab": "tools",
       "title": "Plugin",
       "year": "2026",
-      "cover": "tools/figma-plug-in/cover.svg?v=2",
+      "cover": "tools/figma-plug-in/cover.svg?v=3",
       "page": "tools/figma-plug-in/",
       "blocks": [
         {
           "type": "text",
-          "text": "게임 UI 리소스 작업에서 반복되는 색상 변형, 벡터화, 슬라이스 설정을 Figma 안에서 처리할 수 있도록 만든 플러그인 세 가지입니다."
+          "text": "Figma랑 Photoshop에 UI Resource 제작에 유용한 플러그인을 제작"
         },
         {
           "type": "text",
           "section": true,
-          "text": "01  Color Tint"
+          "layout": "rows",
+          "restartNumbering": true,
+          "kicker": "Figma Plugins",
+          "text": "피그마 플러그인"
         },
         {
           "type": "text",
-          "text": "같은 아이콘의 실루엣을 유지하며 상태나 테마별 색상 버전을 만드는 Figma 플러그인."
+          "feature": true,
+          "text": "Image Vectorizer\nPNG 아이콘을 편집 가능한 벡터로 변환합니다. 북마크 아이콘의 색상 수와 경로 정밀도를 조절한 뒤, 생성된 벡터의 편집점을 확인합니다.",
+          "detailProject": "tool-image-vectorizer"
         },
         {
           "type": "image",
-          "src": "tools/color-tint/actual-screen.jpg",
-          "alt": "원본 아이콘과 Color Tint 색상 미리보기"
+          "src": "tools/figma-plug-in/image-vectorizer.gif",
+          "alt": "노란 북마크 아이콘의 윤곽을 정리하고 벡터 경로를 만드는 과정",
+          "width": 2214,
+          "height": 1397
         },
         {
           "type": "text",
-          "text": "Figma에서 같은 아이콘에 곱하기 모드를 적용하기 전 색상을 미리 본 화면."
-        },
-        {
-          "type": "text",
-          "text": "만든 이유\n상태마다 아이콘을 다시 그리지 않고, 같은 리소스를 바탕으로 서로 다른 컬러 처리를 빠르게 비교하고 싶었습니다."
-        },
-        {
-          "type": "text",
-          "text": "사용 흐름\n레이어를 선택하고 곱하기·색 덮기·컬러라이즈 중 하나를 적용합니다. 강도와 알파를 조절하면서 미리보기에서 비교할 수 있습니다."
-        },
-        {
-          "type": "text",
-          "text": "결과물\n결과를 별도 레이어로 만들어 원본을 남길 수 있습니다. 벡터·텍스트·그룹을 이미지로 처리할 때는 래스터 배율을 선택합니다."
+          "feature": true,
+          "text": "Color Tint\n빛이 번지는 프레임의 투명도를 유지하면서 색을 바꿉니다. 색상을 선택할 때마다 캔버스에 바로 반영돼 여러 색을 빠르게 비교할 수 있습니다.",
+          "detailProject": "tool-color-tint"
         },
         {
           "type": "image",
-          "src": "tools/color-tint/workflow.svg",
-          "alt": "ORIGINAL → MULTIPLY → COLORIZE"
+          "src": "tools/figma-plug-in/color-tint.gif",
+          "alt": "Color Tint에서 프레임의 빛 번짐을 빨간색과 노란색으로 바꾸는 과정",
+          "width": 2214,
+          "height": 1397
         },
         {
           "type": "text",
-          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
+          "feature": true,
+          "text": "Image & Vector Slicer\n이미지와 벡터에서 고정할 부분과 늘릴 부분을 나눕니다. 팝업 장식의 양쪽은 고정하고 가운데 27px만 가로로 늘어나도록 설정해 컴포넌트로 만듭니다.",
+          "detailProject": "tool-vector-image-slicer"
+        },
+        {
+          "type": "image",
+          "src": "tools/figma-plug-in/image-vector-slicer.png",
+          "alt": "팝업 장식의 가운데 구간만 가로로 늘어나도록 지정한 Image & Vector Slicer 설정",
+          "width": 1799,
+          "height": 1282
         },
         {
           "type": "text",
           "section": true,
-          "text": "02  Image Vectorizer"
+          "layout": "rows",
+          "restartNumbering": true,
+          "kicker": "Photoshop Plugins",
+          "text": "포토샵 플러그인"
         },
         {
           "type": "text",
-          "text": "PNG 아이콘을 픽셀 계단이 덜 보이는 편집 가능한 벡터 경로로 바꾸는 Figma 플러그인."
+          "feature": true,
+          "text": "Canvas PNG Export\n여러 레이어와 그룹을 선택해 PNG로 한 번에 내보냅니다. 저장 배율과 파일 이름에 붙일 접두사·접미사를 지정할 수 있습니다."
         },
         {
           "type": "image",
-          "src": "tools/image-vectorizer/actual-screen.jpg",
-          "alt": "Figma에서 원본과 벡터 윤곽을 비교하는 화면"
+          "src": "tools/figma-plug-in/canvas-png-export.png",
+          "alt": "Canvas PNG Export에서 아이콘 그룹 17개를 선택하고 배율과 파일 이름을 설정하는 화면",
+          "width": 570,
+          "height": 1066
         },
         {
           "type": "text",
-          "text": "분홍색 윤곽선을 원본 PNG에 겹쳐 확인한 뒤, 편집 가능한 벡터를 생성했습니다."
-        },
-        {
-          "type": "text",
-          "text": "만든 이유\n자동 추적 결과에 픽셀 계단이 많이 남으면, 작은 아이콘도 확대했을 때 외곽이 지글거려 수동 정리가 필요했습니다."
-        },
-        {
-          "type": "text",
-          "text": "사용 흐름\n투명 경계를 픽셀 사이에서 보간하고 곡선을 베지어로 맞춥니다. 작은 구멍과 분리된 윤곽을 보존하면서 정밀도·모서리·노이즈 제거를 조정할 수 있습니다."
-        },
-        {
-          "type": "text",
-          "text": "결과물\n원본에 윤곽을 겹쳐 비교한 뒤 벡터를 별도 생성합니다. 단색이나 소수 색상의 아이콘에 적합하고, 사진이나 복잡한 그라데이션은 색면으로 단순화됩니다."
+          "feature": true,
+          "text": "Mobile Preview\n포토샵 작업 화면 옆에서 기기별 화면 크기로 UI를 확인합니다. 기종과 화면 방향을 선택하고 자동 갱신을 켜면 수정한 결과를 바로 비교할 수 있습니다."
         },
         {
           "type": "image",
-          "src": "tools/image-vectorizer/workflow.svg",
-          "alt": "PIXEL EDGE → CURVE FIT → EDITABLE PATH"
-        },
-        {
-          "type": "text",
-          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
-        },
-        {
-          "type": "text",
-          "section": true,
-          "text": "03  Vector & Image Slicer"
-        },
-        {
-          "type": "text",
-          "text": "프레임에서 고정할 장식과 늘어날 영역을 나눠, 크기가 달라져도 형태가 유지되도록 만드는 Figma 플러그인."
-        },
-        {
-          "type": "image",
-          "src": "tools/vector-image-slicer/actual-screen.jpg",
-          "alt": "Figma 플러그인의 25슬라이스 고정·늘림 가이드"
-        },
-        {
-          "type": "text",
-          "text": "원본 프레임 옆에서 행·열의 고정 영역과 늘어나는 영역을 25개 칸으로 확인한 화면."
-        },
-        {
-          "type": "text",
-          "text": "만든 이유\n배경을 통째로 늘리면 테두리와 모서리 장식까지 같이 변형됩니다. 고정 영역과 늘어날 영역을 디자인 단계에서 구분하고 싶었습니다."
-        },
-        {
-          "type": "text",
-          "text": "사용 흐름\n이미지나 벡터를 선택한 뒤 3·9·25 슬라이스 프리셋에서 시작합니다. 행·열을 추가해 띠 너비와 고정·늘이기 여부를 지정하고 가이드를 미리 봅니다."
-        },
-        {
-          "type": "text",
-          "text": "결과물\n결과를 Figma 컴포넌트로 만들 수 있습니다. 조각을 수정하거나 필요할 때 원본으로 되돌리는 흐름도 마련했습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/vector-image-slicer/workflow.svg",
-          "alt": "SET GUIDES → PIN DETAILS → RESIZE"
-        },
-        {
-          "type": "text",
-          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
+          "src": "tools/figma-plug-in/mobile-preview.png",
+          "alt": "포토샵 원본 화면과 스마트폰 세로 화면에서의 게임 UI 크기를 비교하는 Mobile Preview",
+          "width": 1930,
+          "height": 1932
         }
       ],
-      "heroKicker": "FIGMA / DESIGN UTILITIES"
+      "heroKicker": "FIGMA / PHOTOSHOP",
+      "layout": "showcase"
     },
     {
       "id": "tool-color-tint",

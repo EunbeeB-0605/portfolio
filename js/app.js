@@ -100,7 +100,8 @@
   function shot(b) {
     const img = media(b.src, b.alt, true);
     if (b.width && b.height) { img.width = b.width; img.height = b.height; }
-    return el('button', { type: 'button', class: 'feature-shot' }, img,
+    const narrow = b.height > b.width * 1.4;
+    return el('button', { type: 'button', class: narrow ? 'feature-shot portrait' : 'feature-shot' }, img,
       el('span', { 'aria-hidden': true }));
   }
 
@@ -125,6 +126,22 @@
     }
   }
 
+  // 개별 플러그인에 보관한 기존 설명과 예시는 필요할 때만 연다.
+  function featureDetails(id) {
+    const project = (D.projects || []).find(p => p.id === id);
+    if (!project?.blocks?.length) return null;
+    const details = el('details', { class: 'feature-details' },
+      el('summary', null, '제작 과정과 추가 예시'));
+    details.addEventListener('toggle', () => {
+      if (!details.open || details.childElementCount > 1) return;
+      const content = el('div', { class: 'feature-notes' });
+      for (const { node } of renderBlocks(project.blocks, true)) content.append(node);
+      details.append(content);
+      PortfolioMedia.enableImages(content);
+    });
+    return details;
+  }
+
   // 기능 설명의 첫 줄은 소제목, 다음 블록은 해당 기능의 이미지 또는 프로토다.
   function projectContent(blocks, showcase) {
     const story = el('div', { class: showcase ? 'blocks showcase' : 'blocks' });
@@ -132,6 +149,7 @@
     for (const { b, node } of renderBlocks(blocks, showcase)) {
       if (!showcase) { story.append(node); continue; }
       if (b.section) {
+        if (b.restartNumbering) number = 0;
         group = el('section', { class: 'showcase-group', 'data-layout': b.layout }, node);
         story.append(group);
         item = group;
@@ -140,7 +158,8 @@
         item = el('div', { class: 'feature' },
           el('div', { class: 'feature-copy' },
             el('h4', null, el('span', { text: String(++number).padStart(2, '0') }), title),
-            el('p', { text: lines.join('\n') })));
+            el('p', { text: lines.join('\n') }),
+            b.detailProject ? featureDetails(b.detailProject) : null));
         group.append(item);
       } else {
         item.append(node);
