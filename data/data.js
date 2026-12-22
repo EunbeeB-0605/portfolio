@@ -644,8 +644,8 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "section": true,
-          "layout": "pair",
-          "kicker": "Slice Examples",
+          "layout": "stack",
+          "kicker": "Tool Examples",
           "text": "슬라이스 적용 예시"
         },
         {
@@ -671,24 +671,6 @@ window.PORTFOLIO = {
           "alt": "모서리와 중앙 장식을 유지한 25슬라이스 프레임과 312 × 244px 결과 미리보기",
           "width": 1268,
           "height": 814
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "preview",
-          "kicker": "Export",
-          "text": "게임용 PNG로 저장"
-        },
-        {
-          "type": "text",
-          "text": "잘라낸 이미지를 원본 크기로 늘려 장식과 테두리를 확인한 뒤 PNG로 저장합니다. 9슬라이스는 Unreal Brush Margin 값을 복사해 엔진에 바로 입력할 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/slice-maker/workflow.svg",
-          "alt": "원본 프레임에서 반복 구간을 줄이고 PNG로 저장하는 과정을 그린 예시",
-          "width": 984,
-          "height": 350
         }
       ],
       "heroKicker": "UI Sliced Resource Maker"

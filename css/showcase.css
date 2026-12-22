@@ -123,7 +123,11 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 2.22fr);
   gap: clamp(32px, 5vw, 74px);
 }
-[data-layout="rows"] .feature + .feature {
+.showcase-group[data-layout="stack"] {
+  grid-template-columns: minmax(0, 1fr);
+  padding-bottom: 0;
+}
+:is([data-layout="rows"], [data-layout="stack"]) .feature + .feature {
   padding-top: 36px;
   margin-top: 8px;
   border-top: 1px solid #ffffff14;

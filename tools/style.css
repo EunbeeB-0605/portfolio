@@ -2,8 +2,10 @@
 .live-example{margin-bottom:36px}.live-example h2{font-size:clamp(21px,3vw,28px);margin:0 0 14px}.capture{margin:0}.capture a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden}.capture img{aspect-ratio:auto;max-height:780px;object-fit:contain;background:#111620}.capture figcaption{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.6}
 
 .tool-close{position:fixed;z-index:2;top:20px;right:clamp(14px,3vw,32px);display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff50;border-radius:50%;background:#16191f;color:#fff}.tool-close:hover{background:#363b49}@media(max-width:720px){.tool-close{top:10px}}
-.slice-examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.slice-examples { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; }
+.slice-examples .capture + .capture { border-top: 1px solid var(--line); padding-top: 36px; }
 .slice-examples img { border: 1px solid var(--line); border-radius: 12px; }
-.slice-examples figcaption { font-size: 15px; line-height: 1.7; }
-.slice-examples strong { display: block; font-size: 20px; color: var(--text); margin: 16px 0 6px; }
-@media (max-width: 720px) { .slice-examples { grid-template-columns: 1fr; } }
+.slice-examples figcaption { font-size: 15px; line-height: 1.7; margin: 0 0 20px; }
+.slice-examples strong { display: block; font-size: 20px; color: var(--text); margin-bottom: 6px; }
+.slice-examples .num { margin-right: 12px; }
+.slice-notes { grid-template-columns: 1fr; }
