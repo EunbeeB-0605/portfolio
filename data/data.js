@@ -250,7 +250,7 @@ window.PORTFOLIO = {
       "blocks": [
         {
           "type": "text",
-          "text": "기존에 상용화된 툴을 보강해 만든 UI/UX를 디자인하고, 작동 예시를 설계할 수 있는 프로토타이핑 툴"
+          "text": "Figma에서 화면을 만들고 ProtoPie에서 움직임을 붙이면서 느낀 불편함에서 출발했습니다. 두 작업을 한곳에서 이어가고 싶었고, 그 뜻을 담은 Beyond에 U를 더해 YOU, 만드는 사람을 이름 안에 담았습니다."
         },
         {
           "type": "text",
@@ -636,71 +636,6 @@ window.PORTFOLIO = {
       "heroKicker": "UI Sliced Resource Maker"
     },
     {
-      "id": "tool-reflibrary",
-      "tab": "tools",
-      "title": "RefLibrary",
-      "year": "2026",
-      "cover": "tools/reflibrary/cover.svg",
-      "page": "tools/reflibrary/",
-      "heroKicker": "OFFLINE MEDIA LIBRARY",
-      "layout": "showcase",
-      "blocks": [
-        {
-          "type": "text",
-          "text": "이미지와 영상을 내 PC에 모아 두고, 기억나는 키워드로 다시 찾는 Windows용 레퍼런스 관리 도구"
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "stack",
-          "kicker": "Tool Examples",
-          "text": "레퍼런스 검색과 관리"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "키워드를 조합해 원하는 이미지 찾기\n‘나무’를 선택하면 나무 이미지가 모입니다. 여기에 ‘픽셀’을 추가하고 ‘정확히 하나만 일치’를 선택하면 두 키워드가 모두 붙은 이미지는 빠집니다. 둘 중 하나라도 포함된 자료를 모두 보려면 ‘하나 이상 일치’로 바꿀 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/reflibrary/keyword-search.gif",
-          "alt": "RefLibrary에서 나무와 픽셀 키워드를 추가하고 지우면서 갤러리의 검색 결과를 비교하는 과정",
-          "width": 2371,
-          "height": 1422
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "이미지와 영상을 한 갤러리에 모으기\n파일을 끌어 놓거나 클립보드에서 붙여넣어 등록합니다. 썸네일 크기를 조절해 여러 시안을 비교하고, 세부 표현이 궁금한 이미지는 원본으로 열어 봅니다. GIF와 WebP, MP4와 AVI 파일도 함께 관리할 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/reflibrary/actual-screen.jpg",
-          "alt": "풍경 이미지 여섯 장을 등록한 RefLibrary 갤러리와 키워드 목록, 썸네일 크기 조절 화면",
-          "width": 1265,
-          "height": 712
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "preview",
-          "kicker": "Reference Workflow",
-          "text": "한 장의 이미지에 여러 키워드"
-        },
-        {
-          "type": "text",
-          "text": "밤하늘의 색감이 마음에 들어 저장한 산 풍경을 나중에는 배경 구도 때문에 다시 찾기도 합니다. 한 장에 ‘산’, ‘야경’, ‘색감’을 함께 붙여 두면 저장한 폴더를 기억하지 않아도 필요한 자료를 찾을 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/reflibrary/workflow.svg",
-          "alt": "레퍼런스를 수집하고 키워드를 붙여 다시 검색하는 세 단계를 그린 설명 그림",
-          "width": 984,
-          "height": 350
-        }
-      ]
-    },
-    {
       "id": "tool-icon-master",
       "tab": "tools",
       "title": "Icon Master",
@@ -758,6 +693,51 @@ window.PORTFOLIO = {
           "height": 614
         }
       ]
+    },
+    {
+      "id": "tool-reflibrary",
+      "tab": "tools",
+      "title": "RefLibrary",
+      "year": "2026",
+      "cover": "tools/reflibrary/cover.svg",
+      "page": "tools/reflibrary/",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "이미지와 영상 레퍼런스를 로컬에 모아 두고, 기억나는 키워드만으로 다시 찾는 Windows 라이브러리."
+        },
+        {
+          "type": "image",
+          "src": "tools/reflibrary/actual-screen.jpg",
+          "alt": "RefLibrary의 키워드와 예제 레퍼런스 갤러리"
+        },
+        {
+          "type": "text",
+          "text": "직접 만든 예제 이미지 6개를 등록하고 키워드 목록과 갤러리를 확인한 화면."
+        },
+        {
+          "type": "text",
+          "text": "만든 이유\n폴더 이름만으로는 하나의 이미지가 어떤 재질·색·화면 구성의 레퍼런스였는지 다시 찾기 어려웠습니다."
+        },
+        {
+          "type": "text",
+          "text": "사용 흐름\n검색과 등록을 한 창으로 묶었습니다. 드래그 앤 드롭·붙여넣기·파일 선택으로 등록하고, 여러 키워드의 하나 이상 일치 또는 정확히 하나만 일치 조건으로 검색합니다."
+        },
+        {
+          "type": "text",
+          "text": "결과물\n큰 썸네일과 원본 보기를 제공하며 GIF·WebP도 관리합니다. MP4·AVI를 등록할 수 있고, 앱에서 재생할 수 없는 영상은 저장한 뒤 외부 플레이어로 열 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/reflibrary/workflow.svg",
+          "alt": "COLLECT → TAG → SEARCH"
+        },
+        {
+          "type": "text",
+          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
+        }
+      ],
+      "heroKicker": "OFFLINE MEDIA LIBRARY"
     }
   ]
 };
