@@ -368,7 +368,7 @@ window.PORTFOLIO = {
       "blocks": [
         {
           "type": "text",
-          "text": "Figma랑 Photoshop에 UI Resource 제작에 유용한 플러그인을 제작"
+          "text": "Figma랑 Photoshop에 UI Resource 제작에 유용한 플러그인 제작"
         },
         {
           "type": "text",
