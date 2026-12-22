@@ -345,24 +345,15 @@ window.PORTFOLIO = {
           "section": true,
           "layout": "preview",
           "kicker": "Prototype Preview",
-          "text": "실제로 작동해보기"
+          "text": "프로토타입 미리보기"
         },
         {
           "type": "text",
           "feature": true,
-          "text": "퀘스트 화면 프로토타입\n왼쪽에서 ‘잃어버린 기차표’를 선택하고 오른쪽 아래의 추적 버튼을 눌러 보세요. 상단 탭에서 퀘스트 종류를 바꿀 수 있습니다."
-        },
-        {
-          "type": "beyound",
-          "src": "tools/beyound/Quest.bpt",
-          "alt": "Beyound 퀘스트 프로토타입",
-          "restart": "left",
-          "width": 1920,
-          "height": 1080
+          "text": "퀘스트 화면"
         },
         {
           "type": "image",
-          "process": true,
           "src": "tools/beyound/beyound-08.gif",
           "alt": "Beyound 타임라인에서 설정한 퀘스트 화면을 미리보기로 실행하는 모습"
         }
