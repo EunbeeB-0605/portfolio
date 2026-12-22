@@ -2910,7 +2910,7 @@ function play(startId) {
   openPlayer(startId, { viewer: true, tools, onScene: id => { sel.value = id; }, pad: EMBED ? 0 : undefined, fitUp: EMBED });
   const t = document.querySelector('.pp-title'); if (t) t.textContent = '▶ ' + (S.doc.title || cur.name);
   if (EMBED) {
-    document.querySelector('.pp-overlay').append(h('button', { class: 'pv-embed-restart', title: '처음부터 (R)', onclick: () => playerRestart() }, '↺'));
+    document.querySelector('.pp-overlay').append(h('button', { class: 'pv-embed-restart', style: Q.get('restart') === 'left' ? { left: '10px', right: 'auto' } : {}, title: '처음부터 (R)', onclick: () => playerRestart() }, '↺'));
     const st = _state();
     if (st && window.parent !== window) window.parent.postMessage({ type: 'beyound-proto-size', w: st.dev.w, h: st.dev.h }, '*');
   }

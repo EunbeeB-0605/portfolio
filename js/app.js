@@ -98,7 +98,11 @@
   const viewer = $('viewer'), body = $('viewerBody');
 
   // Beyound 프로토: viewer/ProtoViewer.html 이 사이트 안의 .bpt 를 열어 보여 줌
-  const protoUrl = src => 'viewer/ProtoViewer.html?embed=1&src=' + encodeURIComponent(/^(\/|[a-z]+:)/i.test(src) ? src : '../' + src);
+  function protoUrl({ src, restart }) {
+    const path = /^(\/|[a-z]+:)/i.test(src) ? src : '../' + src;
+    return 'viewer/ProtoViewer.html?embed=1&src=' + encodeURIComponent(path)
+      + (restart === 'left' ? '&restart=left' : '');
+  }
   window.addEventListener('message', e => {
     const m = e.data;
     if (!m || m.type !== 'beyound-proto-size' || !(m.w > 0 && m.h > 0)) return;
@@ -113,11 +117,56 @@
       const fixed = +b.width > 0 && +b.height > 0;
       const box = el('div', { class: 'block-proto', style: fixed ? `--ar:${b.width / b.height}` : null });
       box.append(b.src
-        ? el('iframe', { src: protoUrl(b.src), loading: 'lazy', allow: 'fullscreen', title: 'Beyound 프로토', 'data-auto': fixed ? null : '1' })
+        ? el('iframe', { src: protoUrl(b), loading: 'lazy', allow: 'fullscreen', title: b.alt || 'Beyound 프로토', 'data-auto': fixed ? null : '1' })
         : el('div', { class: 'block-proto-empty', text: 'Beyound 프로토(.bpt)가 들어갈 자리\n직접 눌러서 조작해 볼 수 있습니다' }));
       return box;
     }
     return media(b.src, b.alt || '', true);
+  }
+
+  // 관리자에서 편집하는 일반 블록을 섹션별로 묶는다. 기능 설명의 첫 줄은 소제목이다.
+  function showcase(blocks, hero) {
+    const story = el('div', { class: 'blocks showcase' });
+    let group = story, item = story, number = 0;
+    for (const b of blocks) {
+      if (b.section) {
+        group = el('section', { class: 'showcase-group', 'data-layout': b.layout }, block(b));
+        story.append(group);
+        item = group;
+      } else if (b.feature && b.type === 'text') {
+        const [title, ...lines] = (b.text || '').split('\n');
+        item = el('div', { class: 'feature' },
+          el('div', { class: 'feature-copy' },
+            el('h4', null, el('span', { text: String(++number).padStart(2, '0') }), title),
+            el('p', { text: lines.join('\n') })));
+        group.append(item);
+      } else if (b.type === 'image' && b.src) {
+        const img = block(b);
+        if (b.width && b.height) { img.width = b.width; img.height = b.height; }
+        item.append(el('a', { class: 'feature-shot', href: b.src, target: '_blank', rel: 'noopener',
+          'aria-label': (b.alt || '이미지') + ' 원본 보기 (새 창)' }, img,
+          el('span', { 'aria-hidden': true, text: '↗' })));
+        item = group;
+      } else if (b.type === 'beyound' && b.src) {
+        group.append(el('a', { class: 'demo-link', href: protoUrl(b), target: '_blank',
+          rel: 'noopener', text: '새 창에서 열기 ↗' }), block(b));
+        const destination = group;
+        destination.tabIndex = -1;
+        hero.querySelector('.tool-hero-copy').append(el('button', {
+          class: 'demo-jump', text: '프로토타입 체험하기',
+          onclick: () => {
+            destination.focus({ preventScroll: true });
+            const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            destination.scrollIntoView({ block: 'end', behavior: reduce ? 'instant' : 'smooth' });
+          }
+        }));
+        item = group;
+      } else {
+        group.append(block(b));
+        item = group;
+      }
+    }
+    return story;
   }
 
   let opener = null;
@@ -138,8 +187,11 @@
       : el('header', { class: 'viewer-head' },
           el('h2', { text: p.title || '' }),
           p.year ? el('span', { text: p.year }) : null);
-    body.replaceChildren(headline,
-      el('div', { class: 'blocks' }, (intro ? blocks.slice(1) : blocks).map(block)));
+    const content = intro ? blocks.slice(1) : blocks;
+    const useShowcase = tool && p.layout === 'showcase';
+    body.classList.toggle('has-showcase', !!useShowcase);
+    body.replaceChildren(headline, useShowcase ? showcase(content, headline)
+      : el('div', { class: 'blocks' }, content.map(block)));
     viewer.hidden = false;
     viewer.scrollTop = 0;
     document.body.classList.add('lock');
