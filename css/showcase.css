@@ -8,6 +8,7 @@
   --space: clamp(38px, 5.2vw, 74px);
   width: min(1180px, calc(100% - 160px));
   margin-top: 24px;
+  margin-bottom: 32px;
 }
 .has-showcase .tool-hero {
   margin-bottom: 0;
@@ -54,7 +55,6 @@
   align-items: start;
   padding: var(--space) 0;
   border-top: var(--rule);
-  scroll-margin-bottom: 32px;
 }
 .showcase .block-section {
   border: 0;
@@ -145,6 +145,7 @@
   align-items: center;
   gap: 16px 30px;
   padding-bottom: 0;
+  scroll-margin-bottom: 32px;
   outline: none;
 }
 .showcase [data-layout="demo"] .block-section { margin: 0; }
@@ -168,7 +169,7 @@
 }
 .demo-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 960px) {
-  .viewer-body.has-showcase { width: calc(100% - 80px); margin: 60px auto; }
+  .viewer-body.has-showcase { width: calc(100% - 80px); margin-top: 60px; }
   [data-layout="rows"] .feature { grid-template-columns: 1fr; gap: 20px; }
   [data-layout="rows"] h4 { flex-direction: row; }
 }
