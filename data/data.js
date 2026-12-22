@@ -361,9 +361,9 @@ window.PORTFOLIO = {
     {
       "id": "tool-figma-plug-in",
       "tab": "tools",
-      "title": "Figma Plug in",
+      "title": "Plugin",
       "year": "2026",
-      "cover": "tools/figma-plug-in/cover.svg",
+      "cover": "tools/figma-plug-in/cover.svg?v=2",
       "page": "tools/figma-plug-in/",
       "blocks": [
         {
