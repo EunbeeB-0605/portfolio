@@ -663,14 +663,14 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "25슬라이스 · 장식 프레임\n모서리와 테두리 중앙의 마름모 장식을 고정하고 그 사이의 직선 구간만 줄입니다. 640 × 300px 프레임을 312 × 244px로 줄여도 장식의 비율이 유지됩니다."
+          "text": "포토샵 플러그인용 Image Slicer"
         },
         {
           "type": "image",
-          "src": "tools/slice-maker/actual-screen.jpg",
-          "alt": "모서리와 중앙 장식을 유지한 25슬라이스 프레임과 312 × 244px 결과 미리보기",
-          "width": 1268,
-          "height": 814
+          "src": "tools/slice-maker/photoshop-image-slicer.png",
+          "alt": "포토샵에서 선택한 UI 패널과 Image Slicer의 9슬라이스 가이드 및 고정 여백 설정 화면",
+          "width": 1769,
+          "height": 1622
         }
       ],
       "heroKicker": "UI Sliced Resource Maker"
