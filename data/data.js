@@ -633,13 +633,13 @@ window.PORTFOLIO = {
       "tab": "tools",
       "title": "Slice Maker",
       "year": "2026",
-      "cover": "tools/slice-maker/cover.svg",
+      "cover": "tools/slice-maker/cover.svg?v=2",
       "page": "tools/slice-maker/",
       "layout": "showcase",
       "blocks": [
         {
           "type": "text",
-          "text": "큰 UI 배경에서 반복 가능한 영역을 줄여, 게임용 슬라이스 PNG를 만드는 Windows 도구."
+          "text": "9 , 25 Slice로 큰 UI 이미지를 잘라주는 도구"
         },
         {
           "type": "text",
@@ -691,7 +691,7 @@ window.PORTFOLIO = {
           "height": 350
         }
       ],
-      "heroKicker": "WINDOWS UTILITY / TEXTURE"
+      "heroKicker": "UI Sliced Resource Maker"
     },
     {
       "id": "tool-reflibrary",
