@@ -2256,7 +2256,7 @@ function openPlayer(startId, opts) {
   screen.addEventListener('pointerdown', onDown);
   screen.addEventListener('pointermove', onMove);
   screen.addEventListener('pointerup', onUp);
-  screen.addEventListener('pointercancel', onUp);
+  screen.addEventListener('pointercancel', () => { if (P.down) P.down.timers.forEach(clearTimeout); P.down = null; });
   screen.addEventListener('pointerleave', () => { if (!P.down) hoverTo([]); });
   screen.addEventListener('wheel', onWheel, { passive: false });
   screen.addEventListener('contextmenu', e => e.preventDefault());
@@ -2307,6 +2307,7 @@ function buildState(pgId) {
   const st = { pgId: fid, name: f.name, root, byId: new Map(), parent: new Map(), base: new Map(), nodes: new Map(), dirtyT: new Set(), dirtyC: new Set(), rangeIn: new Map(), detect: new Map(), startedOnce: false, el: null };
   const walk = (v, p) => { v.sx = 1; v.sy = 1; if (v.opacity == null) v.opacity = 1; st.byId.set(v.id, v); st.parent.set(v.id, p); (v.children || []).forEach(c => walk(c, v.id)); };
   walk(root, null);
+  st.clickable = new Set(trigs(st).filter(t => ['tap', 'doubleTap', 'touchDown', 'touchUp'].includes(t.type)).map(t => t.layer));
   st.byId.forEach((v, id) => st.base.set(id, snap(v)));
   return st;
 }
@@ -2321,7 +2322,13 @@ function mount(st) {
 }
 function index(st, scope) {
   const list = scope.matches && scope.matches('[data-pid]') ? [scope, ...scope.querySelectorAll('[data-pid]')] : [...scope.querySelectorAll('[data-pid]')];
-  for (const g of list) { if (g.closest('defs, mask, clipPath')) continue; const id = g.getAttribute('data-pid'); st.nodes.set(id, g); if (st.byId.has(id)) applyT(st, id); }
+  for (const g of list) {
+    if (g.closest('defs, mask, clipPath')) continue;
+    const id = g.getAttribute('data-pid');
+    st.nodes.set(id, g);
+    if (st.byId.has(id)) applyT(st, id);
+    if (st.clickable.has(id)) g.style.cursor = 'pointer';
+  }
 }
 function matrixOf(v) {
   let m = localMatrix(v);
@@ -2623,10 +2630,22 @@ function watch(st) {
   }
 }
 
+// 지연이 없는 메시지의 후속 동작도 같은 입력에서 처리한다.
+// 순환 메시지는 한 프레임에서 무한히 실행되지 않도록 다음 프레임으로 넘긴다.
+function flushResponses(now) {
+  for (let pass = 0; P && P.timers.length && pass < 16; pass++) {
+    const due = P.timers.filter(x => x.at <= now);
+    if (!due.length) break;
+    P.timers = P.timers.filter(x => x.at > now);
+    for (const x of due) { try { x.fn(); } catch (e) { console.error(e); } }
+    now = performance.now();
+  }
+}
+
 function frame(now) {
   if (!P) return;
   try {
-    if (P.timers.length) { const due = P.timers.filter(x => x.at <= now); P.timers = P.timers.filter(x => x.at > now); due.forEach(x => { try { x.fn(); } catch (e) { console.error(e); } }); }
+    flushResponses(now);
     stepAnims(now);
     if (P.cur) watch(P.cur);
     for (const st of P.states.values()) flush(st);
@@ -2670,7 +2689,8 @@ function onMove(e) {
   if (!d) { hoverTo(chainAt(e)); return; }
   const p = pt(e); d.hist.push(p); if (d.hist.length > 12) d.hist.shift();
   const dx = p.x - d.p0.x, dy = p.y - d.p0.y;
-  if (!d.moved && Math.hypot(dx, dy) > 4) {
+  // 축소된 프로토에서도 탭 허용 범위는 화면 픽셀 기준이다.
+  if (!d.moved && Math.hypot(dx, dy) * P.scale > (e.pointerType === 'touch' ? 8 : 4)) {
     d.moved = true; d.timers.forEach(clearTimeout);
     const st = d.st;
     // 드래그 시작: 따라가기 대상의 시작 위치 기억 + 나머지 반응 실행
@@ -2734,6 +2754,8 @@ function onUp(e) {
     const now = performance.now(), L = P.lastTap;
     if (L && now - L.t < 320 && L.st === st && L.ids[0] === d.ids[0]) { ofType(st, d.ids, 'doubleTap').forEach(t => fire(st, t)); P.lastTap = null; }
     else P.lastTap = { t: now, st, ids: d.ids };
+    flushResponses(performance.now());
+    if (P && P.cur === st) flush(st);
   }
   if (d.moved) {
     // 플링: 놓기 직전 속도
@@ -2786,6 +2808,7 @@ function onKey(e) {
   const list = st ? trigs(st).filter(t => t.type === 'keyPress' && t.opts.key != null && (t.opts.key === e.key || String(t.opts.key).toLowerCase() === String(e.key).toLowerCase())) : [];
   e.stopPropagation();
   if (list.length) { e.preventDefault(); if (!e.repeat) list.forEach(t => fire(st, t)); return; }
+  if (e.key === 'Escape' && P.viewer && window.parent !== window) { window.parent.postMessage({ type: 'beyound-proto-escape' }, location.origin); return; }
   if (e.key === 'Escape' && !P.viewer) { e.preventDefault(); closePlayer(); return; }
   if ((e.key === 'r' || e.key === 'R') && !e.ctrlKey) { e.preventDefault(); restart(); return; }
   if (e.key === 'F5') e.preventDefault();

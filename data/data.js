@@ -250,13 +250,14 @@ window.PORTFOLIO = {
       "blocks": [
         {
           "type": "text",
-          "text": "게임 UI를 디자인하고, 버튼을 눌렀을 때의 반응까지 설계할 수 있는 Windows용 편집기입니다."
+          "text": "기존에 상용화된 툴을 보강해 만든 UI/UX를 디자인하고, 작동 예시를 설계할 수 있는 프로토타이핑 툴"
         },
         {
           "type": "text",
           "section": true,
           "layout": "pair",
-          "text": "Familiar Features"
+          "kicker": "Familiar Features",
+          "text": "우리에게 익숙한 기능"
         },
         {
           "type": "text",
@@ -286,7 +287,8 @@ window.PORTFOLIO = {
           "type": "text",
           "section": true,
           "layout": "rows",
-          "text": "Enhanced Features"
+          "kicker": "Enhanced Features",
+          "text": "더 보강된 기능"
         },
         {
           "type": "text",
@@ -342,27 +344,13 @@ window.PORTFOLIO = {
           "type": "text",
           "section": true,
           "layout": "preview",
-          "text": "Prototype Preview"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "퀘스트 화면 프로토타입\n탭과 퀘스트 목록에 클릭 동작을 연결하고, 선택 표시와 상세 정보가 바뀌는 타이밍을 조절했습니다. 편집기에서 미리보기를 실행해 전환 과정을 확인합니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-08.gif",
-          "alt": "Beyound 타임라인에서 설정한 퀘스트 화면을 미리보기로 실행하는 모습"
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "demo",
+          "kicker": "Prototype Preview",
           "text": "실제로 작동해보기"
         },
         {
           "type": "text",
-          "text": "왼쪽에서 ‘잃어버린 기차표’를 선택하고 오른쪽 아래의 추적 버튼을 눌러 보세요. 상단 탭에서 퀘스트 종류를 바꿀 수 있습니다."
+          "feature": true,
+          "text": "퀘스트 화면 프로토타입\n왼쪽에서 ‘잃어버린 기차표’를 선택하고 오른쪽 아래의 추적 버튼을 눌러 보세요. 상단 탭에서 퀘스트 종류를 바꿀 수 있습니다."
         },
         {
           "type": "beyound",
@@ -371,6 +359,12 @@ window.PORTFOLIO = {
           "restart": "left",
           "width": 1920,
           "height": 1080
+        },
+        {
+          "type": "image",
+          "process": true,
+          "src": "tools/beyound/beyound-08.gif",
+          "alt": "Beyound 타임라인에서 설정한 퀘스트 화면을 미리보기로 실행하는 모습"
         }
       ]
     },

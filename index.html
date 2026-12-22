@@ -9,7 +9,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
 <link rel="stylesheet" href="css/style.css?v=20261221-figma-pack">
-<link rel="stylesheet" href="css/showcase.css?v=20261222-2">
+<link rel="stylesheet" href="css/showcase.css?v=20261222-3">
+<link rel="stylesheet" href="css/media-viewer.css?v=1">
 </head>
 <body>
 <div class="page">
@@ -27,6 +28,7 @@
   <article class="viewer-body" id="viewerBody"></article>
 </div>
 
+<script src="js/media-viewer.js?v=1"></script>
 <script>
 // 관리자 페이지에서 저장한 내용이 바로 보이도록 data.js 는 캐시 없이 불러온 뒤 화면을 그림
 (function () {
@@ -34,7 +36,7 @@
   d.src = 'data/data.js?v=' + Date.now();
   d.onload = d.onerror = function () {
     var a = document.createElement('script');
-    a.src = 'js/app.js?v=20261222-beyound';
+    a.src = 'js/app.js?v=20261222-preview';
     document.body.appendChild(a);
   };
   document.body.appendChild(d);

@@ -481,19 +481,30 @@
       };
       const label = { image: '이미지', video: 'MP4', text: '텍스트', beyound: 'Beyound 프로토' }[b.type] || b.type;
       let body;
-      if (b.type === 'text') body = el('div', { class: 'block-body text' }, textarea(b, 'text', { rows: 4, placeholder: '설명 글 (가운데 정렬로 보입니다)' }));
+      if (b.type === 'text') body = el('div', { class: 'block-body text' },
+        b.section && b.kicker != null ? field('작은 영문 제목', input(b, 'kicker')) : null,
+        textarea(b, 'text', { rows: b.section ? 1 : 4, placeholder: '설명 글' }));
       else if (b.type === 'beyound') {
-        // 미리보기: 저장 전 파일은 임시 주소(blob:)로, 저장된 파일은 사이트 경로로 ProtoViewer 에 넘김
-        const src = previews.get(b.src) || (b.src ? '../' + b.src : '');
         body = el('div', { class: 'block-body proto' },
-          b.src ? el('iframe', { class: 'proto-preview', src: 'viewer/ProtoViewer.html?embed=1&src=' + encodeURIComponent(src), title: '프로토 미리보기' })
+          b.src ? PortfolioMedia.player({ ...b, src: resolve(b.src) })
             : el('div', { class: 'proto-file', text: '.bpt 파일 없음' }),
           el('div', { class: 'proto-size' },
             field('화면 가로(px)', input(b, 'width', { type: 'number', min: 1, placeholder: '자동' })),
             field('화면 세로(px)', input(b, 'height', { type: 'number', min: 1, placeholder: '자동' }))),
           el('small', { class: 'proto-hint', text: '비워 두면 프로토의 시작 화면 크기에 맞춰 자동으로 비율이 정해집니다. 미리보기에서 직접 눌러 볼 수 있어요.' }));
       }
-      else body = el('div', { class: 'block-body' }, mediaEl(b.src));
+      else {
+        body = el('div', { class: 'block-body' }, mediaEl(b.src));
+        PortfolioMedia.enableImages(body);
+        if (b.type === 'image' && p.blocks[i - 1]?.type === 'beyound') {
+          body.append(el('label', { class: 'check process-choice' },
+            el('input', { type: 'checkbox', checked: b.process, onchange: e => {
+              b.process = e.target.checked || undefined;
+              changed();
+            } }),
+            el('span', { text: '이 이미지를 바로 위 프로토타입의 제작 과정으로 표시' })));
+        }
+      }
       return el('div', { class: 'block' },
         el('div', { class: 'block-bar' },
           el('span', { class: 'kind', text: `${i + 1}. ${label}${b.src ? ' · ' + fileName(b.src) : ''}` }),

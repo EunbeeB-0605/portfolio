@@ -1,0 +1,163 @@
+/* 이미지 확대는 프로젝트의 스크롤 위치와 브라우저 주소를 그대로 둔다. */
+.zoom-image { cursor: zoom-in; }
+.zoom-image:focus-visible, .media-close:focus-visible, .proto-controls button:focus-visible {
+  outline: 2px solid #95aaff;
+  outline-offset: 3px;
+}
+body:has(.image-popup[open], .proto-view.is-expanded),
+.viewer:has(.proto-view.is-expanded) { overflow: hidden; }
+.image-popup {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: none;
+  margin: 0;
+  padding: 0;
+  background: #090a0eef;
+  color: white;
+  overflow: hidden;
+}
+.image-popup::backdrop { background: #05060acc; }
+.image-scroll {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  position: absolute;
+  inset: 14px 72px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.image-scroll img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  cursor: zoom-in;
+}
+.image-popup.zoomed .image-scroll { display: block; }
+.image-popup.zoomed img {
+  margin: auto;
+  min-width: 150%;
+  max-width: none;
+  max-height: none;
+  cursor: zoom-out;
+}
+.media-close {
+  border: 1px solid #ffffff44;
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #282a32;
+  color: white;
+  padding: 0;
+  cursor: pointer;
+}
+.media-close::before, .media-close::after {
+  content: "";
+  grid-area: 1 / 1;
+  width: 20px;
+  height: 2px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+.media-close::after { transform: rotate(-45deg); }
+.media-close:hover { background: #424550; }
+
+/* 프로토타입은 인라인 재생이 기본이며, 크게 보기에서도 같은 iframe을 쓴다. */
+.proto-view { min-width: 0; }
+.proto-view .feature-shot { position: relative; display: block; width: 100%; }
+.proto-view [hidden] { display: none; }
+.proto-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 15px;
+}
+.proto-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 38px;
+  padding: 7px 15px;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  color: #e0e2ed;
+  background: transparent;
+  cursor: pointer;
+}
+.proto-modes {
+  display: flex;
+  background: #242631;
+  border-radius: 11px;
+  padding: 3px;
+}
+.proto-controls [aria-pressed="true"] { background: #bbc6ff; color: #131629; }
+.proto-controls [aria-pressed="false"]:hover { background: #363949; }
+.proto-controls .proto-expand {
+  margin-left: auto;
+  border: 1px solid #ffffff38;
+  background: #20212a;
+}
+.proto-expand:hover { background: #353746; }
+.proto-expand::before, .feature-shot span::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background:
+    linear-gradient(currentColor 0 0) left top,
+    linear-gradient(currentColor 0 0) right top,
+    linear-gradient(currentColor 0 0) right bottom,
+    linear-gradient(currentColor 0 0) left bottom;
+  background-repeat: no-repeat;
+  background-size: 5px 5px;
+  clip-path: polygon(0 0,100% 0,100% 100%,0 100%,0 0,2px 2px,2px 12px,12px 12px,12px 2px,2px 2px);
+}
+.proto-view .block-proto {
+  position: relative;
+  aspect-ratio: var(--ar, 16 / 9);
+  background: #141417;
+  border-radius: 12px;
+}
+.proto-stage { position: absolute; inset: 0; }
+.proto-stage iframe {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+.proto-stage .media-close { display: none; }
+.is-expanded .proto-stage {
+  position: fixed;
+  z-index: 1000;
+  background: #141417;
+  padding: 0 72px;
+}
+.is-expanded .media-close { display: grid; }
+.is-expanded iframe { border-radius: 0; }
+.viewer:has(.is-expanded) .viewer-close { visibility: hidden; }
+@media (max-width: 720px) {
+  .proto-controls button { font-size: 13px; padding: 7px 10px; gap: 6px; }
+  .proto-controls { gap: 4px; }
+  .image-scroll { inset: 64px 4px 12px; }
+  .is-expanded .proto-stage { padding: 64px 0 12px; }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .image-scroll { inset: 4px 62px; }
+  .is-expanded .proto-stage { padding: 0 62px; }
+}
