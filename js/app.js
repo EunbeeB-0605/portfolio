@@ -126,22 +126,6 @@
     }
   }
 
-  // 개별 플러그인에 보관한 기존 설명과 예시는 필요할 때만 연다.
-  function featureDetails(id) {
-    const project = (D.projects || []).find(p => p.id === id);
-    if (!project?.blocks?.length) return null;
-    const details = el('details', { class: 'feature-details' },
-      el('summary', null, '제작 과정과 추가 예시'));
-    details.addEventListener('toggle', () => {
-      if (!details.open || details.childElementCount > 1) return;
-      const content = el('div', { class: 'feature-notes' });
-      for (const { node } of renderBlocks(project.blocks, true)) content.append(node);
-      details.append(content);
-      PortfolioMedia.enableImages(content);
-    });
-    return details;
-  }
-
   // 기능 설명의 첫 줄은 소제목, 다음 블록은 해당 기능의 이미지 또는 프로토다.
   function projectContent(blocks, showcase) {
     const story = el('div', { class: showcase ? 'blocks showcase' : 'blocks' });
@@ -158,8 +142,7 @@
         item = el('div', { class: 'feature' },
           el('div', { class: 'feature-copy' },
             el('h4', null, el('span', { text: String(++number).padStart(2, '0') }), title),
-            el('p', { text: lines.join('\n') }),
-            b.detailProject ? featureDetails(b.detailProject) : null));
+            el('p', { text: lines.join('\n') })));
         group.append(item);
       } else {
         item.append(node);

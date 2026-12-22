@@ -381,8 +381,7 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "Image Vectorizer\nPNG 아이콘을 편집 가능한 벡터로 변환합니다. 북마크 아이콘의 색상 수와 경로 정밀도를 조절한 뒤, 생성된 벡터의 편집점을 확인합니다.",
-          "detailProject": "tool-image-vectorizer"
+          "text": "Image Vectorizer\nPNG 아이콘을 편집 가능한 벡터로 변환합니다. 북마크 아이콘의 색상 수와 경로 정밀도를 조절한 뒤, 생성된 벡터의 편집점을 확인합니다."
         },
         {
           "type": "image",
@@ -394,8 +393,7 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "Color Tint\n빛이 번지는 프레임의 투명도를 유지하면서 색을 바꿉니다. 색상을 선택할 때마다 캔버스에 바로 반영돼 여러 색을 빠르게 비교할 수 있습니다.",
-          "detailProject": "tool-color-tint"
+          "text": "Color Tint\n빛이 번지는 프레임의 투명도를 유지하면서 색을 바꿉니다. 색상을 선택할 때마다 캔버스에 바로 반영돼 여러 색을 빠르게 비교할 수 있습니다."
         },
         {
           "type": "image",
@@ -407,8 +405,7 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "Image & Vector Slicer\n이미지와 벡터에서 고정할 부분과 늘릴 부분을 나눕니다. 팝업 장식의 양쪽은 고정하고 가운데 27px만 가로로 늘어나도록 설정해 컴포넌트로 만듭니다.",
-          "detailProject": "tool-vector-image-slicer"
+          "text": "Image & Vector Slicer\n이미지와 벡터에서 고정할 부분과 늘릴 부분을 나눕니다. 팝업 장식의 양쪽은 고정하고 가운데 27px만 가로로 늘어나도록 설정해 컴포넌트로 만듭니다."
         },
         {
           "type": "image",
