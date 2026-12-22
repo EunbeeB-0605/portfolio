@@ -1,5 +1,5 @@
 /* 제작 툴의 기능별 소개 */
-.viewer:has(.has-showcase) {
+.viewer:has(.tool-hero) {
   background: radial-gradient(ellipse at 76% 0%, #191c2a, transparent 65%) #101115;
 }
 .viewer-body.has-showcase {
@@ -19,9 +19,6 @@
   letter-spacing: .065em;
   color: var(--accent);
 }
-.tool-hero-copy:only-child { grid-column: 1 / -1; }
-.has-showcase .tool-hero-intro { max-width: 24em; text-wrap: balance; }
-.tool-hero-copy:only-child .tool-hero-intro { max-width: none; }
 .has-showcase .tool-hero-credit { margin-top: 18px; }
 .has-showcase :is(a, button):focus-visible {
   outline: 2px solid var(--accent);
@@ -103,7 +100,7 @@
   border: 1px solid #ffffff26;
 }
 .feature-shot:hover::after { border-color: var(--accent); }
-.feature-shot img { aspect-ratio: auto 1907 / 992; }
+.feature-shot img:not([width]) { aspect-ratio: auto 1907 / 992; }
 .feature-shot span {
   position: absolute;
   right: 12px;
@@ -148,7 +145,7 @@
 }
 @media (max-width: 720px) {
   .viewer-body.has-showcase { width: calc(100% - 40px); }
-  .has-showcase .tool-hero { padding-top: 6px; gap: 30px; }
+  .has-showcase .tool-hero { padding-top: 6px; }
   .has-showcase .tool-hero h2 { font-size: clamp(48px, 13vw, 72px); }
   .showcase-group, .showcase-group[data-layout="pair"] {
     grid-template-columns: 1fr;

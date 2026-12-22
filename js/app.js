@@ -155,21 +155,18 @@
     const p = (D.projects || []).find(x => x.id === id);
     if (!p) return false;
     const blocks = p.blocks || [];
-    const toolCover = p.heroKicker && coverOf(p);
-    const intro = toolCover && blocks[0] && blocks[0].type === 'text' ? blocks[0].text : '';
-    const headline = toolCover
+    const intro = p.heroKicker && blocks[0]?.type === 'text' ? blocks[0].text : '';
+    const headline = p.heroKicker
       ? el('header', { class: 'tool-hero' },
-          el('div', { class: 'tool-hero-copy' },
-            el('div', { class: 'tool-hero-kicker', text: p.heroKicker }),
-            el('h2', { text: p.title || '' }),
-            intro ? el('p', { class: 'tool-hero-intro', text: intro }) : null,
-            el('p', { class: 'tool-hero-credit', text: ['백은비', 'AI 협업 제작', p.year].filter(Boolean).join(' · ') })),
-          p.showHeroCover === false ? null : el('div', { class: 'tool-hero-cover' }, media(toolCover, p.title, false)))
+          el('div', { class: 'tool-hero-kicker', text: p.heroKicker }),
+          el('h2', { text: p.title || '' }),
+          intro ? el('p', { class: 'tool-hero-intro', text: intro }) : null,
+          el('p', { class: 'tool-hero-credit', text: ['백은비', 'AI 협업 제작', p.year].filter(Boolean).join(' · ') }))
       : el('header', { class: 'viewer-head' },
           el('h2', { text: p.title || '' }),
           p.year ? el('span', { text: p.year }) : null);
     const content = intro ? blocks.slice(1) : blocks;
-    const useShowcase = toolCover && p.layout === 'showcase';
+    const useShowcase = p.heroKicker && p.layout === 'showcase';
     body.classList.toggle('has-showcase', !!useShowcase);
     PortfolioMedia.close();
     body.replaceChildren(headline, projectContent(content, useShowcase));

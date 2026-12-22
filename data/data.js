@@ -246,7 +246,6 @@ window.PORTFOLIO = {
       "cover": "tools/beyound/cover.svg?v=2",
       "page": "tools/beyound/",
       "heroKicker": "UI/UX Design Prototyping tool",
-      "showHeroCover": false,
       "layout": "showcase",
       "blocks": [
         {
@@ -636,40 +635,60 @@ window.PORTFOLIO = {
       "year": "2026",
       "cover": "tools/slice-maker/cover.svg",
       "page": "tools/slice-maker/",
+      "layout": "showcase",
       "blocks": [
         {
           "type": "text",
           "text": "큰 UI 배경에서 반복 가능한 영역을 줄여, 게임용 슬라이스 PNG를 만드는 Windows 도구."
         },
         {
+          "type": "text",
+          "section": true,
+          "layout": "pair",
+          "kicker": "Slice Examples",
+          "text": "슬라이스 적용 예시"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "9슬라이스 · 툴팁 배경\n가이드를 움직여 둥근 모서리와 별 장식을 고정합니다. 가로와 세로로 늘릴 부분을 각각 1px씩 남겨 376 × 226px 배경을 92 × 85px로 줄였습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/slice-maker/slice-maker-09.gif",
+          "alt": "툴팁 배경의 9슬라이스 가이드를 조정하고 잘라낸 결과를 확인하는 과정",
+          "width": 1884,
+          "height": 1206
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "25슬라이스 · 장식 프레임\n모서리와 테두리 중앙의 마름모 장식을 고정하고 그 사이의 직선 구간만 줄입니다. 640 × 300px 프레임을 312 × 244px로 줄여도 장식의 비율이 유지됩니다."
+        },
+        {
           "type": "image",
           "src": "tools/slice-maker/actual-screen.jpg",
-          "alt": "Slice Maker에서 25슬라이스 결과를 미리 보는 화면"
+          "alt": "모서리와 중앙 장식을 유지한 25슬라이스 프레임과 312 × 244px 결과 미리보기",
+          "width": 1268,
+          "height": 814
         },
         {
           "type": "text",
-          "text": "예제 텍스처를 640 × 300 px에서 312 × 244 px로 줄이고 고정 영역을 확인한 화면."
+          "section": true,
+          "layout": "preview",
+          "kicker": "Export",
+          "text": "게임용 PNG로 저장"
         },
         {
           "type": "text",
-          "text": "만든 이유\n긴 툴팁 배경을 원본 크기 그대로 저장하는 대신, 모서리와 중심 장식을 유지하면서 늘려 쓸 부분만 남긴 작은 텍스처가 필요했습니다."
-        },
-        {
-          "type": "text",
-          "text": "사용 흐름\n9·25 슬라이스를 선택하고 고정 여백과 가운데 영역을 지정합니다. 원본과 결과를 비교하며 최종 크기를 확인합니다."
-        },
-        {
-          "type": "text",
-          "text": "결과물\n슬라이스용 PNG를 저장합니다. 9 슬라이스는 Unreal Brush Margin 값도 복사할 수 있어 엔진에 입력할 여백을 따로 계산하지 않아도 됩니다."
+          "text": "잘라낸 이미지를 원본 크기로 늘려 장식과 테두리를 확인한 뒤 PNG로 저장합니다. 9슬라이스는 Unreal Brush Margin 값을 복사해 엔진에 바로 입력할 수 있습니다."
         },
         {
           "type": "image",
           "src": "tools/slice-maker/workflow.svg",
-          "alt": "SOURCE ART → TRIM REPEATS → EXPORT PNG"
-        },
-        {
-          "type": "text",
-          "text": "핵심 작업 흐름을 설명하기 위해 새로 그린 예시입니다. 실제 앱 화면은 아닙니다."
+          "alt": "원본 프레임에서 반복 구간을 줄이고 PNG로 저장하는 과정을 그린 예시",
+          "width": 984,
+          "height": 350
         }
       ],
       "heroKicker": "WINDOWS UTILITY / TEXTURE"
