@@ -246,6 +246,7 @@ window.PORTFOLIO = {
       "cover": "tools/beyound/cover.svg?v=2",
       "page": "tools/beyound/",
       "heroKicker": "UI/UX Design Prototyping tool",
+      "showHeroCover": false,
       "layout": "showcase",
       "blocks": [
         {
@@ -349,8 +350,7 @@ window.PORTFOLIO = {
         },
         {
           "type": "text",
-          "feature": true,
-          "text": "퀘스트 화면"
+          "text": "각종 트리거를 사용하여 작동 프로토타입을 제작할 수 있다."
         },
         {
           "type": "image",
