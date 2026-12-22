@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="632" viewBox="0 0 808 632" role="img">
+  <title>Icon Master</title>
+  <defs>
+    <radialGradient id="bg" cx=".53" cy=".38" r=".72">
+      <stop stop-color="#402d77"/><stop offset="1" stop-color="#10141e"/>
+    </radialGradient>
+    <linearGradient id="top" x2=".8" y2="1">
+      <stop stop-color="#f4efff"/><stop offset="1" stop-color="#ad95ff"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#cbb8ff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="808" height="632" fill="url(#bg)"/>
+  <rect width="808" height="632" fill="url(#dots)"/>
+  <g fill="#cbb8ff" font-family="Segoe UI,Arial,sans-serif">
+    <text x="57" y="75" font-size="18" font-weight="700" letter-spacing="2.6">ICON REQUEST MANAGER</text>
+    <text x="55" y="525" fill="white" font-size="78" font-weight="700" letter-spacing="-2.2">Icon Master</text>
+    <text x="58" y="597" font-size="16" font-weight="600" letter-spacing="3">REQUEST / TRACK / SYNC</text>
+  </g>
+  <rect x="737" y="571" width="20" height="20" rx="4" fill="#cbb8ff"/>
+  <g fill="none" stroke="white">
+    <path d="M55 106H753" opacity=".22" stroke-width="2"/>
+    <circle cx="404" cy="278" r="146" opacity=".15"/>
+    <circle cx="404" cy="278" r="127" opacity=".13"/>
+  </g>
+  <g stroke-width="4" stroke-linejoin="round">
+    <path d="M404 258l110 56-110 56-110-56z" fill="#403478" stroke="#9d85ff"/>
+    <path d="M404 220l110 56-110 56-110-56z" fill="#8062d7" stroke="#c9b8ff"/>
+    <path d="M404 182l110 56-110 56-110-56z" fill="url(#top)" stroke="#e7dfff"/>
+    <path d="M404 204c6 23 16 29 44 34-28 5-38 11-44 34-6-23-16-29-44-34 28-5 38-11 44-34" fill="#513999"/>
+    <circle cx="492" cy="333" r="34" fill="#82ebdf" stroke="#241d44" stroke-width="7"/>
+    <path d="M477 333l10 10 20-21" fill="none" stroke="#241d44" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

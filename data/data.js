@@ -636,6 +636,65 @@ window.PORTFOLIO = {
       "heroKicker": "UI Sliced Resource Maker"
     },
     {
+      "id": "tool-icon-master",
+      "tab": "tools",
+      "title": "Icon Master",
+      "year": "2026",
+      "cover": "tools/icon-master/cover.svg",
+      "page": "tools/icon-master/",
+      "heroKicker": "ICON REQUEST MANAGER",
+      "layout": "showcase",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "기획팀의 아이콘 발주부터 UI 팀의 제작 현황, 언리얼 에디터 등록 상태까지 한곳에서 확인하는 웹 도구"
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "stack",
+          "kicker": "Icon Workflow",
+          "text": "아이콘 발주부터 등록까지"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "여러 품목이 섞여 있던 발주 시트\n기존에는 ‘DT 아이콘’ 구글 시트에 장비, 재화, 스킬 등 다양한 요청이 접수 순서대로 쌓였습니다. 발주량이 늘면서 이번 업데이트에 필요한 장비 아이콘을 찾는 일도 번거로워졌습니다. 카테고리와 마일스톤으로 행을 추리고, 멀리 떨어진 열을 오가며 요청 내용과 진행 상태를 대조해야 했습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/icon-master/request-sheet.svg",
+          "alt": "기존 구글 시트를 가상 데이터로 재구성한 화면. 여러 카테고리 사이에 장비 아이콘 세 건이 흩어져 있습니다.",
+          "width": 1440,
+          "height": 618
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "기획팀과 UI 팀이 함께 보는 품목별 현황\n기획자가 공유 링크를 열어 품목명과 마일스톤, 레퍼런스를 등록하면 요청이 카테고리별로 모입니다. UI 작업자는 ‘장비’ 탭에서 남은 작업량을 확인하고, 마일스톤을 선택해 이번 업데이트에 필요한 요청만 볼 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/icon-master/dashboard.svg",
+          "alt": "가상 데이터로 재구성한 Icon Master 장비 탭. 장비 세 건 중 별빛 나침반의 아이콘은 완료, DT는 미등록으로 표시됩니다.",
+          "width": 1440,
+          "height": 956
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "언리얼 에디터 연동과 상태 자동 갱신\n언리얼 에디터에서 Icon Master 데이터를 바로 등록하고 동기화할 수 있게 만들었습니다. 아이콘 제작 상태와 데이터 테이블(DT) 등록 상태는 각각 자동으로 갱신됩니다.\nUI 작업자는 ‘별빛 나침반’처럼 제작은 끝났지만 등록이 남은 품목을 바로 찾을 수 있습니다. 기획자도 담당자에게 따로 묻지 않고 등록 여부를 확인할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/icon-master/editor-sync.svg",
+          "alt": "가상 데이터로 재구성한 언리얼 에디터의 Icon Master 데이터 등록 메뉴와 별빛 나침반의 DT 상태가 미등록에서 등록으로 바뀌는 예시",
+          "width": 1440,
+          "height": 614
+        }
+      ]
+    },
+    {
       "id": "tool-reflibrary",
       "tab": "tools",
       "title": "RefLibrary",

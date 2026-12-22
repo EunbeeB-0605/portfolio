@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="614" viewBox="0 0 1440 614" role="img" font-family="Segoe UI, Pretendard, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title>언리얼 에디터 메뉴와 별빛 나침반의 데이터 등록 전후 · 가상 데이터로 재구성한 화면</title>
+  <defs><linearGradient id="viewport" x2="0" y2="1"><stop stop-color="#51565e"/><stop offset=".36" stop-color="#34383c"/><stop offset="1" stop-color="#222226"/></linearGradient><linearGradient id="purple" x2="1" y2="1"><stop stop-color="#211054"/><stop offset="1" stop-color="#422087"/></linearGradient></defs>
+  <rect x="0" y="0" width="1440" height="614" rx="0" fill="#141416"/>
+  <rect x="0" y="0" width="1440" height="48" rx="0" fill="#171719"/>
+  <circle cx="30" cy="24" r="15" fill="#353639" stroke="#b5b6b9" stroke-width="1.4"/>
+  <path d="M23 19l7-4 7 4-7 4zM23 19v10l7 4 7-4V19M30 23v10" stroke="#eeeff1" stroke-width="1.5" fill="none"/>
+  <text x="68" y="31" font-size="18" fill="#b9b9bf" font-weight="500">파일     편집     창     툴</text>
+  <rect x="293" y="0" width="154" height="48" rx="0" fill="#0875cf"/>
+  <text x="370" y="31" font-size="19" fill="#fff" font-weight="600" text-anchor="middle">프로젝트 툴</text>
+  <text x="478" y="31" font-size="18" fill="#b9b9bf" font-weight="500">데이터 검증     도움말</text>
+  <rect x="1288" y="8" width="126" height="32" rx="16" fill="#343438"/><text x="1351" y="28.95" font-size="15" fill="#e0e0e8" font-weight="650" text-anchor="middle">가상 데이터</text>
+  <rect x="0" y="48" width="1440" height="54" rx="0" fill="#252526"/>
+  <rect x="0" y="107" width="1104" height="294" rx="0" fill="url(#viewport)"/>
+  <rect x="1108" y="107" width="332" height="294" rx="0" fill="#252526"/>
+  <path d="M33 65h18l6 6v16H33zM39 65v8h11v-8M39 87V77h12v10M85 60v31" stroke="#aeafb0" stroke-width="2" fill="none"/>
+  <text x="111" y="82" font-size="17" fill="#e1e1e3" font-weight="500">선택 모드</text>
+  <path d="M212 73h10l-5 6z" stroke="none" stroke-width="0" fill="#c9c9cd"/>
+  <path d="M998 60v30m180-30v30m146-30v30" stroke="#505052" stroke-width="2" fill="none"/>
+  <path d="M1027 63l19 12-19 12z" stroke="none" stroke-width="0" fill="#54b660"/>
+  <rect x="1062" y="67" width="6" height="16" rx="1" fill="#a5a5ab"/>
+  <rect x="1072" y="67" width="6" height="16" rx="1" fill="#a5a5ab"/>
+  <rect x="1095" y="67" width="16" height="16" rx="2" fill="#a5a5ab"/>
+  <path d="M1145 73h10l-5 6z" stroke="none" stroke-width="0" fill="#c7c7cb"/>
+  <path d="M1206 69h22v15h-22zM1217 85v4m-6 0h12" stroke="#b9b9bf" stroke-width="1.7" fill="none"/>
+  <text x="1242" y="82" font-size="16" fill="#b9b9bf" font-weight="500">플랫폼</text>
+  <path d="M1300 73h10l-5 6z" stroke="none" stroke-width="0" fill="#c7c7cb"/>
+  <circle cx="1368" cy="74" r="9" fill="none" stroke="#b9b9bf" stroke-width="3"/>
+  <circle cx="1368" cy="74" r="3" fill="#b9b9bf" stroke="none" stroke-width="1"/>
+  <text x="1388" y="80" font-size="15" fill="#b9b9bf" font-weight="500">설정</text>
+  <rect x="10" y="117" width="115" height="31" rx="5" fill="#25272a"/>
+  <text x="25" y="138" font-size="15" fill="#c7c7cb" font-weight="500">원근</text>
+  <path d="M95 130h10l-5 6z" stroke="none" stroke-width="0" fill="#c7c7cb"/>
+  <rect x="131" y="117" width="90" height="31" rx="5" fill="#25272a"/>
+  <text x="146" y="138" font-size="15" fill="#c7c7cb" font-weight="500">표시</text>
+  <path d="M194 130h10l-5 6z" stroke="none" stroke-width="0" fill="#c7c7cb"/>
+  <path d="M0 212L-1310 400M50 212L-1138 400M100 212L-966 400M150 212L-794 400M200 212L-622 400M250 212L-450 400M300 212L-278 400M350 212L-106 400M400 212L66 400M450 212L238 400M500 212L410 400M550 212L582 400M600 212L754 400M650 212L926 400M700 212L1098 400M750 212L1270 400M800 212L1442 400M850 212L1614 400M900 212L1786 400M950 212L1958 400M1000 212L2130 400M1050 212L2302 400M0 220H1104M0 232H1104M0 248H1104M0 270H1104M0 300H1104M0 340H1104M0 390H1104" stroke="#494c51" stroke-width="1" fill="none"/>
+  <text x="1133" y="137" font-size="17" fill="#eeeeef" font-weight="600">아웃라이너</text>
+  <rect x="1126" y="151" width="296" height="30" rx="5" fill="#151516"/>
+  <circle cx="1146" cy="165" r="6" fill="none" stroke="#808287" stroke-width="1.5"/>
+  <path d="M1150 170l5 5" stroke="#808287" stroke-width="1.8" fill="none"/>
+  <text x="1168" y="172" font-size="15" fill="#98999c" font-weight="500">검색</text>
+  <rect x="1109" y="191" width="331" height="32" rx="0" fill="#303033"/>
+  <text x="1131" y="213" font-size="16" fill="#c7c7cb" font-weight="500">이름</text>
+  <path d="M1131 238l5 5-5 5" stroke="#b9b9bf" stroke-width="1.8" fill="none"/><rect x="1152" y="236" width="17" height="13" rx="2" fill="#9b9c9f"/><text x="1182" y="247" font-size="16" fill="#c7c7cb" font-weight="500">환경</text>
+  <path d="M1131 272l5 5-5 5" stroke="#b9b9bf" stroke-width="1.8" fill="none"/><rect x="1152" y="270" width="17" height="13" rx="2" fill="#9b9c9f"/><text x="1182" y="281" font-size="16" fill="#c7c7cb" font-weight="500">라이팅</text>
+  <path d="M1131 306l5 5-5 5" stroke="#b9b9bf" stroke-width="1.8" fill="none"/><rect x="1152" y="304" width="17" height="13" rx="2" fill="#9b9c9f"/><text x="1182" y="315" font-size="16" fill="#c7c7cb" font-weight="500">배경</text>
+  <path d="M1131 340l5 5-5 5" stroke="#b9b9bf" stroke-width="1.8" fill="none"/><rect x="1152" y="338" width="17" height="13" rx="2" fill="#9b9c9f"/><text x="1182" y="349" font-size="16" fill="#c7c7cb" font-weight="500">카메라</text>
+  <rect x="296" y="55" width="464" height="323" rx="6" fill="#101013"/>
+  <rect x="293" y="48" width="466" height="322" rx="4" fill="#353536" stroke="#535357" stroke-width="1"/>
+  <rect x="310" y="65" width="432" height="37" rx="18" fill="#242425"/>
+  <circle cx="333" cy="82" r="7" fill="none" stroke="#89898c" stroke-width="2"/>
+  <path d="M338 87l6 6" stroke="#89898c" stroke-width="2" fill="none"/>
+  <text x="357" y="90" font-size="18" fill="#99999a" font-weight="500">메뉴 검색</text>
+  <text x="315" y="131" font-size="15" fill="#b8b8ba" font-weight="500">데이터 관리</text>
+  <path d="M418 125H739" stroke="#646465" stroke-width="1" fill="none"/>
+  <text x="339" y="166" font-size="20" fill="#fff" font-weight="500">데이터 테이블 상태 확인</text>
+  <rect x="293" y="183" width="466" height="49" rx="0" fill="#0875cf"/>
+  <text x="339" y="215" font-size="21" fill="#fff" font-weight="600">데이터 테이블 관리</text>
+  <path d="M726 201l6 6-6 6" stroke="#fff" stroke-width="3" fill="none"/>
+  <text x="315" y="266" font-size="15" fill="#b8b8ba" font-weight="500">에셋 관리</text>
+  <path d="M406 260H739" stroke="#646465" stroke-width="1" fill="none"/>
+  <text x="339" y="302" font-size="20" fill="#fff" font-weight="500">에셋 검색</text>
+  <text x="339" y="341" font-size="20" fill="#fff" font-weight="500">레퍼런스 뷰어</text>
+  <rect x="764" y="186" width="452" height="179" rx="5" fill="#121214"/>
+  <rect x="758" y="183" width="452" height="174" rx="3" fill="#353536" stroke="#565659" stroke-width="1"/>
+  <text x="784" y="214" font-size="15" fill="#b8b8ba" font-weight="500">데이터 테이블</text>
+  <path d="M902 208H1191" stroke="#646465" stroke-width="1" fill="none"/>
+  <rect x="758" y="232" width="452" height="52" rx="0" fill="#0875cf"/>
+  <path d="M788 249l14 9-14 9z" stroke="none" stroke-width="0" fill="#fff"/>
+  <text x="820" y="266" font-size="22" fill="#fff" font-weight="600">Icon Master 데이터 등록</text>
+  <path d="M788 305l14 9-14 9z" stroke="none" stroke-width="0" fill="#fff"/>
+  <text x="820" y="322" font-size="22" fill="#fff" font-weight="500">Icon Master 갱신</text>
+  <path d="M1115 265l8 38 8-11 11 19 8-5-11-19 14-2z" stroke="#111" stroke-width="2" fill="white"/>
+  <rect x="0" y="401" width="1440" height="213" rx="0" fill="url(#purple)"/>
+  <path d="M0 401H1440" stroke="#8966da" stroke-width="1.6" fill="none"/>
+  <text x="56" y="447" font-size="23" fill="#fff" font-weight="700">Icon Master</text>
+  <text x="212" y="446" font-size="18" fill="#d9ccff" font-weight="600">/   동기화 전후</text>
+  <rect x="55" y="466" width="1330" height="111" rx="14" fill="#faf9ff"/>
+  <rect x="80" y="487" width="70" height="70" rx="15" fill="#30245a"/>
+  <circle cx="115" cy="522" r="25" fill="none" stroke="#d4b7ff" stroke-width="2.5"/>
+  <circle cx="115" cy="522" r="19" fill="none" stroke="#856fc0" stroke-width="1.2"/>
+  <path d="M115 494l6 22 19 6-19 6-6 22-6-22-19-6 19-6z" stroke="none" stroke-width="0" fill="#ffd999"/>
+  <path d="M115 494v28l-6-6zM140 522h-25l6-6zM115 550v-28l6 6zM90 522h25l-6 6z" stroke="none" stroke-width="0" fill="#ffac54"/>
+  <circle cx="115" cy="522" r="4" fill="#faf0d0" stroke="none" stroke-width="1"/>
+  <text x="172" y="512" font-size="16" fill="#746695" font-weight="600">장비   /   M2</text>
+  <text x="172" y="545" font-size="23" fill="#252038" font-weight="750">별빛 나침반</text>
+  <path d="M399 488v67" stroke="#ded9ef" stroke-width="2" fill="none"/>
+  <text x="456" y="510" font-size="16" fill="#6d6387" font-weight="650">등록 전</text>
+  <text x="456" y="546" font-size="18" fill="#252038" font-weight="650">아이콘</text>
+  <rect x="524" y="522" width="80" height="32" rx="16" fill="#d6f6ea"/><text x="564" y="543.61" font-size="17" fill="#0c734f" font-weight="650" text-anchor="middle">완료</text>
+  <text x="645" y="546" font-size="18" fill="#252038" font-weight="650">DT</text>
+  <rect x="682" y="522" width="100" height="32" rx="16" fill="#ffe9d0"/><text x="732" y="543.61" font-size="17" fill="#934916" font-weight="650" text-anchor="middle">미등록</text>
+  <text x="948" y="510" font-size="16" fill="#6d6387" font-weight="650">등록 후</text>
+  <text x="948" y="546" font-size="18" fill="#252038" font-weight="650">아이콘</text>
+  <rect x="1016" y="522" width="80" height="32" rx="16" fill="#d6f6ea"/><text x="1056" y="543.61" font-size="17" fill="#0c734f" font-weight="650" text-anchor="middle">완료</text>
+  <text x="1137" y="546" font-size="18" fill="#252038" font-weight="650">DT</text>
+  <rect x="1174" y="522" width="100" height="32" rx="16" fill="#d6f6ea"/><text x="1224" y="543.61" font-size="17" fill="#0c734f" font-weight="650" text-anchor="middle">등록</text>
+  <circle cx="854" cy="522" r="25" fill="#ede7ff" stroke="none" stroke-width="1"/>
+  <path d="M842 522h23m-9-9 9 9-9 9" stroke="#613dca" stroke-width="3" fill="none"/>
+</svg>
