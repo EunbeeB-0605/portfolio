@@ -659,44 +659,26 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "키워드를 조합해 원하는 이미지 찾기\n‘나무’를 선택하면 나무 이미지가 모입니다. 여기에 ‘픽셀’을 추가하고 ‘정확히 하나만 일치’를 선택하면 두 키워드가 모두 붙은 이미지는 빠집니다. 둘 중 하나라도 포함된 자료를 모두 보려면 ‘하나 이상 일치’로 바꿀 수 있습니다."
+          "text": "이미지 등록하기\n핀터레스트에서 이미지를 RefLibrary로 끌어옵니다. 그림의 스타일과 소재로 다시 찾을 수 있도록 ‘픽셀’과 ‘보물상자’를 키워드로 붙여 등록합니다."
         },
         {
           "type": "image",
-          "src": "tools/reflibrary/keyword-search.gif",
-          "alt": "RefLibrary에서 나무와 픽셀 키워드를 추가하고 지우면서 갤러리의 검색 결과를 비교하는 과정",
-          "width": 2371,
-          "height": 1422
+          "src": "tools/reflibrary/reference-01-register.gif",
+          "alt": "핀터레스트의 보물상자 이미지를 RefLibrary로 끌어와 두 키워드를 붙이고 등록하는 과정",
+          "width": 3615,
+          "height": 1644
         },
         {
           "type": "text",
           "feature": true,
-          "text": "이미지와 영상을 한 갤러리에 모으기\n파일을 끌어 놓거나 클립보드에서 붙여넣어 등록합니다. 썸네일 크기를 조절해 여러 시안을 비교하고, 세부 표현이 궁금한 이미지는 원본으로 열어 봅니다. GIF와 WebP, MP4와 AVI 파일도 함께 관리할 수 있습니다."
+          "text": "이미지 찾기\n검색 조건을 ‘모두 일치’로 두고 ‘픽셀’과 ‘보물상자’를 차례로 입력합니다. 방금 등록한 이미지와 같은 키워드가 붙은 다른 이미지를 나란히 비교할 수 있습니다."
         },
         {
           "type": "image",
-          "src": "tools/reflibrary/actual-screen.jpg",
-          "alt": "풍경 이미지 여섯 장을 등록한 RefLibrary 갤러리와 키워드 목록, 썸네일 크기 조절 화면",
-          "width": 1265,
-          "height": 712
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "preview",
-          "kicker": "Reference Workflow",
-          "text": "한 장의 이미지에 여러 키워드"
-        },
-        {
-          "type": "text",
-          "text": "밤하늘의 색감이 마음에 들어 저장한 산 풍경을 나중에는 배경 구도 때문에 다시 찾기도 합니다. 한 장에 ‘산’, ‘야경’, ‘색감’을 함께 붙여 두면 저장한 폴더를 기억하지 않아도 필요한 자료를 찾을 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/reflibrary/workflow.svg",
-          "alt": "레퍼런스를 수집하고 키워드를 붙여 다시 검색하는 세 단계를 그린 설명 그림",
-          "width": 984,
-          "height": 350
+          "src": "tools/reflibrary/reference-02-search.gif",
+          "alt": "픽셀과 보물상자 키워드가 모두 일치하는 이미지 두 장을 갤러리에서 찾는 과정",
+          "width": 2367,
+          "height": 1406
         }
       ]
     },
