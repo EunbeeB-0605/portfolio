@@ -255,7 +255,7 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "section": true,
-          "layout": "pair",
+          "layout": "rows",
           "kicker": "Familiar Features",
           "text": "우리에게 익숙한 기능"
         },
