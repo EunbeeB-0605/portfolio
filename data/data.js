@@ -640,14 +640,14 @@ window.PORTFOLIO = {
       "tab": "tools",
       "title": "RefLibrary",
       "year": "2026",
-      "cover": "tools/reflibrary/cover.svg",
+      "cover": "tools/reflibrary/cover.svg?v=2",
       "page": "tools/reflibrary/",
-      "heroKicker": "OFFLINE MEDIA LIBRARY",
+      "heroKicker": "Reference Scrapbook",
       "layout": "showcase",
       "blocks": [
         {
           "type": "text",
-          "text": "이미지와 영상을 내 PC에 모아 두고, 기억나는 키워드로 다시 찾는 Windows용 레퍼런스 관리 도구"
+          "text": "핀터레스트에 저장한 이미지의 원본이 사라지면 출처를 다시 찾기 어려웠고, 비슷한 색감이나 구도의 이미지를 비교하려면 여러 보드를 오가야 했습니다. 그래서 레퍼런스를 내 PC나 개인 클라우드에 직접 보관하고, 기억나는 키워드만으로 필요한 자료를 빠르게 모아 볼 수 있도록 RefLibrary를 만들었습니다."
         },
         {
           "type": "text",
