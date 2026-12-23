@@ -356,6 +356,10 @@ window.PORTFOLIO = {
           "src": "tools/beyound/beyound-08.gif",
           "alt": "Beyound 타임라인에서 설정한 퀘스트 화면을 미리보기로 실행하는 모습"
         }
+      ],
+      "usedTools": [
+        "claude",
+        "codex"
       ]
     },
     {
@@ -448,7 +452,13 @@ window.PORTFOLIO = {
         }
       ],
       "heroKicker": "FIGMA / PHOTOSHOP",
-      "layout": "showcase"
+      "layout": "showcase",
+      "usedTools": [
+        "photoshop",
+        "figma",
+        "claude",
+        "codex"
+      ]
     },
     {
       "id": "tool-color-tint",
@@ -494,7 +504,11 @@ window.PORTFOLIO = {
         }
       ],
       "heroKicker": "FIGMA PLUGIN / COLOR",
-      "hidden": true
+      "hidden": true,
+      "usedTools": [
+        "claude",
+        "codex"
+      ]
     },
     {
       "id": "tool-image-vectorizer",
@@ -540,7 +554,11 @@ window.PORTFOLIO = {
         }
       ],
       "heroKicker": "FIGMA PLUGIN / VECTOR",
-      "hidden": true
+      "hidden": true,
+      "usedTools": [
+        "claude",
+        "codex"
+      ]
     },
     {
       "id": "tool-vector-image-slicer",
@@ -586,7 +604,11 @@ window.PORTFOLIO = {
         }
       ],
       "heroKicker": "FIGMA PLUGIN / LAYOUT",
-      "hidden": true
+      "hidden": true,
+      "usedTools": [
+        "claude",
+        "codex"
+      ]
     },
     {
       "id": "tool-slice-maker",
@@ -633,7 +655,12 @@ window.PORTFOLIO = {
           "height": 1622
         }
       ],
-      "heroKicker": "UI Sliced Resource Maker"
+      "heroKicker": "UI Sliced Resource Maker",
+      "usedTools": [
+        "photoshop",
+        "claude",
+        "codex"
+      ]
     },
     {
       "id": "tool-reflibrary",
@@ -680,6 +707,10 @@ window.PORTFOLIO = {
           "width": 2367,
           "height": 1406
         }
+      ],
+      "usedTools": [
+        "claude",
+        "codex"
       ]
     },
     {
@@ -739,6 +770,11 @@ window.PORTFOLIO = {
           "width": 1440,
           "height": 614
         }
+      ],
+      "usedTools": [
+        "unreal",
+        "claude",
+        "codex"
       ]
     }
   ]
