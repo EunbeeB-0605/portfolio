@@ -459,7 +459,7 @@
     preview(selection.map(tool => tool.id));
     return el('section', { class: 'card tool-picker', 'aria-label': '사용 툴' },
       el('div', { class: 'tool-picker-head' }, el('h3', { text: '사용 툴' }), count, clear),
-      el('p', { class: 'tool-hint', text: '저장하면 선택한 툴이 프로젝트의 닫기 버튼 왼쪽에 표시됩니다.' }),
+      el('p', { class: 'tool-hint', text: '저장하면 선택한 툴이 프로젝트 제목 위에 왼쪽 정렬로 표시됩니다.' }),
       el('div', { class: 'tool-preview', inert: true, 'aria-hidden': 'true' },
         el('span', { class: 'tool-preview-label', text: '미리보기' }),
         flags, el('span', { class: 'tool-preview-close' })),

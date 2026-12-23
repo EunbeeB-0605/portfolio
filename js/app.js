@@ -95,7 +95,7 @@
   }
 
   // ── 크게 보기 ──
-  const viewer = $('viewer'), body = $('viewerBody');
+  const viewer = $('viewer'), body = $('viewerBody'), flags = $('projectFlags');
 
   function shot(b) {
     const img = media(b.src, b.alt, true);
@@ -171,8 +171,8 @@
     const useShowcase = p.heroKicker && p.layout === 'showcase';
     body.classList.toggle('has-showcase', !!useShowcase);
     PortfolioMedia.close();
-    window.ProjectTools?.renderFlags($('projectFlags'), p.usedTools);
-    body.replaceChildren(headline, projectContent(content, useShowcase));
+    window.ProjectTools?.renderFlags(flags, p.usedTools);
+    body.replaceChildren(flags, headline, projectContent(content, useShowcase));
     PortfolioMedia.enableImages(body);
     viewer.hidden = false;
     viewer.scrollTop = 0;
