@@ -205,8 +205,9 @@
       await backend.save(files, `포트폴리오 수정 (${new Date().toLocaleString('ko-KR')})`, (i, n) => {
         if (n > 1) updateSaveState(`저장 중… ${i}/${n}`);
       });
-      pending.clear();
-      dirty = false;
+      // 저장 요청 도중 스위치 등을 다시 바꿨다면 새 변경은 저장 대상으로 남긴다.
+      for (const file of files) pending.delete(file.path);
+      dirty = JSON.stringify(data) !== json;
       toast(backend.doneMessage);
     } catch (e) {
       console.error(e);
@@ -430,6 +431,43 @@
     ];
   }
 
+  function projectToolPicker(p) {
+    const count = el('span', { class: 'tool-count', 'aria-live': 'polite' });
+    const flags = el('div', { class: 'project-flags', hidden: true });
+    const clear = el('button', { class: 'tool-clear', type: 'button', text: '모두 끄기', onclick: () => {
+      switches.forEach(input => { input.checked = false; });
+      update();
+    } });
+    const selection = ProjectTools.selected(p.usedTools);
+    const switches = ProjectTools.items.map(tool => el('input', {
+      type: 'checkbox', role: 'switch', value: tool.id, checked: selection.includes(tool),
+      'aria-label': tool.name + ' (' + tool.ko + ')', onchange: update
+    }));
+
+    function preview(ids) {
+      ProjectTools.renderFlags(flags, ids);
+      count.textContent = ids.length + '개 선택';
+      clear.disabled = !ids.length;
+    }
+    function update() {
+      const ids = switches.filter(input => input.checked).map(input => input.value);
+      if (ids.length) p.usedTools = ids;
+      else delete p.usedTools;
+      preview(ids);
+      changed();
+    }
+    preview(selection.map(tool => tool.id));
+    return el('section', { class: 'card tool-picker', 'aria-label': '사용 툴' },
+      el('div', { class: 'tool-picker-head' }, el('h3', { text: '사용 툴' }), count, clear),
+      el('p', { class: 'tool-hint', text: '저장하면 선택한 툴이 프로젝트의 닫기 버튼 왼쪽에 표시됩니다.' }),
+      el('div', { class: 'tool-preview', inert: true, 'aria-hidden': 'true' },
+        el('span', { class: 'tool-preview-label', text: '미리보기' }),
+        flags, el('span', { class: 'tool-preview-close' })),
+      el('div', { class: 'tool-options' }, ProjectTools.items.map((tool, i) =>
+        el('label', { class: 'tool-choice', title: tool.ko },
+          ProjectTools.symbol(tool), el('span', { text: tool.name }), switches[i]))));
+  }
+
   // 프로젝트 편집
   function projectEditView() {
     const p = data.projects.find(x => x.id === editing);
@@ -529,6 +567,7 @@
       el('div', { class: 'pedit' },
         side,
         el('div', null,
+          window.ProjectTools ? projectToolPicker(p) : null,
           el('div', { class: 'blocks-title' },
             el('h3', { text: '크게 보기에 들어갈 내용' }),
             el('small', { text: '위에서부터 세로로 이어집니다 · 가로 1400px 이상 권장' })),

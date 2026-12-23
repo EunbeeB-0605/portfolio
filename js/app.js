@@ -171,6 +171,7 @@
     const useShowcase = p.heroKicker && p.layout === 'showcase';
     body.classList.toggle('has-showcase', !!useShowcase);
     PortfolioMedia.close();
+    window.ProjectTools?.renderFlags($('projectFlags'), p.usedTools);
     body.replaceChildren(headline, projectContent(content, useShowcase));
     PortfolioMedia.enableImages(body);
     viewer.hidden = false;

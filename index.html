@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
 <link rel="stylesheet" href="css/style.css?v=20261222-5">
 <link rel="stylesheet" href="css/showcase.css?v=20261222-8">
+<link rel="stylesheet" href="css/project-tools.css?v=1">
 <link rel="stylesheet" href="css/media-viewer.css?v=1">
 </head>
 <body>
@@ -22,6 +23,7 @@
 </div>
 
 <div class="viewer" id="viewer" hidden>
+  <div class="project-flags" id="projectFlags" role="group" aria-label="사용 툴" hidden></div>
   <button class="viewer-close" id="viewerClose" aria-label="닫기">
     <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
   </button>
@@ -29,6 +31,7 @@
 </div>
 
 <script src="js/media-viewer.js?v=1"></script>
+<script src="js/project-tools.js?v=1"></script>
 <script>
 // 관리자 페이지에서 저장한 내용이 바로 보이도록 data.js 는 캐시 없이 불러온 뒤 화면을 그림
 (function () {
@@ -36,7 +39,7 @@
   d.src = 'data/data.js?v=' + Date.now();
   d.onload = d.onerror = function () {
     var a = document.createElement('script');
-    a.src = 'js/app.js?v=20261222-8';
+    a.src = 'js/app.js?v=20261223-1';
     document.body.appendChild(a);
   };
   document.body.appendChild(d);

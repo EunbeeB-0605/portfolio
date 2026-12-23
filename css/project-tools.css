@@ -1,0 +1,74 @@
+/* 프로젝트에 선택한 작업 도구. 공개 화면과 관리자 미리보기에 같은 깃발을 사용한다. */
+.tool-symbol {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  color: var(--tool-color);
+  background-color: var(--tool-bg);
+}
+.tool-symbol svg { display: block; width: 82%; height: auto; }
+.project-flags {
+  display: flex;
+  gap: 5px;
+  width: max-content;
+  max-width: calc(100% - 92px);
+}
+.project-flags[hidden] { display: none; }
+.viewer > .project-flags, .top > .project-flags {
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  right: 78px;
+}
+.top > .project-flags { right: calc(clamp(14px, 3vw, 32px) + 56px); max-width: calc(100% - 100px); }
+.tool-flag {
+  position: relative;
+  width: 40px;
+  height: 58px;
+  min-width: 0;
+  outline: none;
+  cursor: help;
+  filter: drop-shadow(0 3px 4px #0004);
+}
+.tool-flag .tool-symbol {
+  width: 100%;
+  height: 100%;
+  padding: 10px 0 8px;
+  border-top: 3px solid var(--tool-color);
+  border-radius: 0;
+  clip-path: polygon(0 0,100% 0,100% 100%,50% 85%,0 100%);
+  background-image: linear-gradient(#ffffff14, transparent 72%, #0002);
+  box-shadow: inset 1px 0 #ffffff20, inset -1px 0 #ffffff20;
+}
+.tool-flag svg { width: 76%; max-width: 30px; }
+.tool-flag:is(:hover,:focus) { z-index: 1; }
+.tool-flag:is(:hover,:focus) .tool-symbol { filter: brightness(1.24); }
+.tool-flag:focus-visible { outline: 2px solid white; outline-offset: 1px; }
+.tool-flag:is(:hover,:focus)::after {
+  content: attr(aria-label);
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  color: #191b25;
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.project-flags:has(.tool-flag:hover) .tool-flag:focus:not(:hover)::after { display: none; }
+.viewer > .project-flags:not([hidden]) ~ .viewer-body:not(.has-showcase) { margin-top: 78px; }
+@media (max-width: 720px) {
+  .viewer > .project-flags { right: 67px; max-width: calc(100% - 77px); }
+  .project-flags { gap: 3px; }
+  .tool-flag { width: 34px; height: 50px; }
+  .tool-flag:nth-child(-n+2):nth-last-child(n+4)::after { left: 0; transform: none; }
+  .top:has(.project-flags:not([hidden])) { padding-top: 52px; min-height: 92px; }
+}
