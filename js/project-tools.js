@@ -22,8 +22,10 @@
       '<defs><linearGradient id="__gradient__" x1="0%" y1="90%" x2="90%" y2="10%"><stop stop-color="#77e3ff"/><stop offset=".5" stop-color="#739aff"/><stop offset="1" stop-color="#ff99c6"/></linearGradient></defs><path fill="url(#__gradient__)" d="M16 0C18 11 21 14 32 16 21 18 18 21 16 32 14 21 11 18 0 16 11 14 14 11 16 0"/>'],
     ['beyound', 'Beyound', '비욘드', '#302e60', '#b8baff',
       '<path fill-rule="evenodd" d="M6 4h11a7 7 0 0 1 5 12 6.7 6.7 0 0 1-4 12H6zm6 5v5h5a2.5 2.5 0 0 0 0-5zm0 10v4h6a2 2 0 0 0 0-4z"/><path fill="white" d="m26 1 1.5 4.5L32 7l-4.5 1.5L26 13l-1.5-4.5L20 7l4.5-1.5z"/>'],
-    ['artdesk', 'ArtDesk', '아트데스크', '#123d3c', '#70ead8',
-      '<path d="m3 27 6-15 10-3 5 5-3 10-15 6 8-9a3 3 0 1 0-3-3z"/><path fill="white" d="m20 6 4-4 7 7-4 4z"/>']
+    ['artdesk', 'ArtDesk', '아트데스크', '#222529', '#6edba3',
+      '<path d="M12.4 5.5C13.9 2.6 18.1 2.6 19.6 5.5L30.8 26.7Q31.6 28.3 29.9 28.3H24Q22.8 28.3 22.2 27.1L16 15.1 11 15Z"/>' +
+      '<path fill="#96edba" d="M12.4 5.5 16 15.1 9.8 27.1Q9.2 28.3 8 28.3H2.1Q.4 28.3 1.2 26.7Z"/>' +
+      '<circle fill="#ff792e" cx="16" cy="25.5" r="3.15"/>']
   ].map(([id, name, ko, background, color, glyph]) => ({ id, name, ko, background, color, glyph }));
 
   let nextGlyph = 0;
