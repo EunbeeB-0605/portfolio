@@ -515,7 +515,13 @@
       const replace = async () => {
         const [f] = await pickFiles(ACCEPT[b.type] || ACCEPT.media); if (!f) return;
         const kind = kindOf(f.name); if (!kind) return;
-        const path = addUpload(f, p.id); if (path) { b.type = kind; b.src = path; changed(true); }
+        const path = addUpload(f, p.id);
+        if (path) {
+          b.type = kind;
+          b.src = path;
+          delete b.previewFocus;
+          changed(true);
+        }
       };
       const label = { image: '이미지', video: 'MP4', text: '텍스트', beyound: 'Beyound 프로토' }[b.type] || b.type;
       let body;

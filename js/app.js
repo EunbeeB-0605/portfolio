@@ -100,6 +100,13 @@
   function shot(b) {
     const img = media(b.src, b.alt, true);
     if (b.width && b.height) { img.width = b.width; img.height = b.height; }
+    // 본문에서만 작업 영역을 확대한다. 팝업은 원본 전체를 보여준다.
+    if (b.previewFocus) {
+      const { x, y, zoom } = b.previewFocus;
+      if ([x, y, zoom].every(Number.isFinite) && zoom > 1) {
+        img.style.transform = `scale(${zoom}) translate(${50 - x}%, ${50 - y}%)`;
+      }
+    }
     const narrow = b.height > b.width * 1.4;
     return el('button', { type: 'button', class: narrow ? 'feature-shot portrait' : 'feature-shot' }, img,
       el('span', { 'aria-hidden': true }));

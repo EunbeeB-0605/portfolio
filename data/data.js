@@ -363,6 +363,188 @@ window.PORTFOLIO = {
       ]
     },
     {
+      "id": "tool-artdesk",
+      "tab": "tools",
+      "title": "Art Desk",
+      "year": "2026",
+      "cover": "tools/artdesk/cover.svg",
+      "page": "tools/artdesk/",
+      "heroKicker": "2D Resource make tool",
+      "layout": "showcase",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "상용 편집기에 기능과 AI 보조 도구가 늘면서 아이콘 하나를 고칠 때도 프로그램이 무겁게 느껴졌습니다. 정작 필요한 기능은 여러 툴에 흩어져 있어 작업 도중 창을 자주 오갔습니다. 그래서 게임 UI용 2D 리소스 제작에 꼭 필요한 기능만 모아 가벼운 편집기 Art Desk를 만들었습니다."
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "overview",
+          "kicker": "First Build",
+          "text": "1차 제작 · 기본 구조 잡기"
+        },
+        {
+          "type": "text",
+          "text": "캔버스 왼쪽에 도구를, 오른쪽에 속성과 레이어를 배치했습니다. 작업 흐름을 빠르게 확인하기 위해 새 문서 만들기, 색상 선택, 단축키 설정, 필터 적용부터 구현했습니다."
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "새 문서"
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/first-canvas.png",
+          "alt": "1차 제작 화면. 캔버스 크기와 해상도를 입력하고 아이콘, 팝업, 배너 규격을 고르는 새 문서 창",
+          "width": 2412,
+          "height": 1556
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "색상 선택"
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/first-color.png",
+          "alt": "1차 제작 화면. 레이어 스타일에서 색상 오버레이를 선택하고 효과 색상을 지정하는 모습",
+          "width": 2412,
+          "height": 1556
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "단축키"
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/first-shortcuts.png",
+          "alt": "1차 제작 화면. 파일과 편집 명령을 목록에서 찾아 단축키를 지정하는 창",
+          "width": 3840,
+          "height": 2085
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "필터"
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/first-filter.png",
+          "alt": "1차 제작 화면. 픽셀 아트 나무에 적용할 가우시안 흐림 반경을 조절하는 창",
+          "width": 3837,
+          "height": 2084
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "rows",
+          "kicker": "Second Build",
+          "text": "2차 제작 · 세부 기능 다듬기",
+          "restartNumbering": true
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "용도별 캔버스 프리셋\n텍스트로 나열했던 규격을 아이콘과 크기가 함께 보이는 카드로 바꿨습니다. 팝업이나 배너를 고르면 옆에서 문서 크기를 확인하고, 투명 배경으로 바로 작업을 시작할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/refined-canvas.png",
+          "alt": "아이콘, 모바일 화면, 팝업, 배너와 아틀라스 프리셋을 문서 설정과 함께 배치한 새 문서 창",
+          "width": 3834,
+          "height": 2084,
+          "previewFocus": {
+            "x": 50,
+            "y": 50,
+            "zoom": 2.2
+          }
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "색상 검색과 비교\n자주 쓰는 색을 그룹이나 이름, HEX 코드로 찾을 수 있게 했습니다. 캔버스에서 직접 뽑은 색과 기존 색을 나란히 비교하고 불투명도까지 한 창에서 조절합니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/refined-color.png",
+          "alt": "색상 프리셋 검색, 기존 색과 새 색 비교, HEX와 불투명도 입력을 한 창에 모은 색상 선택기",
+          "width": 3840,
+          "height": 2085,
+          "previewFocus": {
+            "x": 61,
+            "y": 46,
+            "zoom": 2.02
+          }
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "찾기 쉬운 단축키\n하나의 긴 목록을 도구, 레이어, 마스크 등으로 나눴습니다. 명령 이름이 기억나면 검색하고, 이름이 낯설면 분류를 따라가며 원하는 키를 지정할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/refined-shortcuts.png",
+          "alt": "기능별 분류와 전체 명령 검색을 추가한 단축키 설정 창",
+          "width": 3838,
+          "height": 2084,
+          "previewFocus": {
+            "x": 50,
+            "y": 50,
+            "zoom": 1.8
+          }
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "적용 전 필터 미리보기\n반경만 입력하던 가우시안 흐림 창에 미리보기를 더했습니다. 나무의 잎처럼 작은 디테일이 얼마나 남는지 확대해서 보고, 원본과 비교한 뒤 적용할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/artdesk/refined-filter.png",
+          "alt": "나무 그림의 원본과 흐림 효과를 비교할 수 있는 확대 미리보기와 반경 슬라이더",
+          "width": 3840,
+          "height": 2085,
+          "previewFocus": {
+            "x": 63,
+            "y": 62,
+            "zoom": 2.08
+          }
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "benefits",
+          "kicker": "Why Art Desk",
+          "text": "게임 UI 작업에서 편해진 점",
+          "restartNumbering": true
+        },
+        {
+          "type": "text",
+          "text": "Photoshop에서 익숙해진 레이어 편집 방식을 살리면서, 리소스를 다른 툴로 옮기는 과정도 줄였습니다. Art Desk에서 만든 버튼은 Figma에서 편집할 수 있는 레이어나 SVG로 바로 내보낼 수 있습니다."
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "가벼운 편집 환경\n버튼 색 하나를 바꿀 때도 부담 없이 열 수 있도록 가볍게 만들었습니다. 아이콘을 새로 그릴 때는 128, 256, 512px 중 하나를 고르면 바로 시작할 수 있습니다."
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "모서리마다 다른 디테일\n같은 사각형으로 네 모서리가 둥근 버튼도, 위쪽만 둥근 탭도 만들 수 있습니다. 모양과 반경을 정한 뒤 Alt 키를 누르고 원하는 모서리만 따로 다듬습니다."
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "Figma처럼 쓰는 라이브러리\n자주 쓰는 버튼과 아이콘을 라이브러리에 등록하고 다음 화면에서 바로 꺼내 씁니다. 이전 작업 파일을 열어 필요한 레이어를 찾아 복사하던 과정이 줄었습니다."
+        }
+      ],
+      "usedTools": [
+        "claude",
+        "codex"
+      ]
+    },
+    {
       "id": "tool-figma-plug-in",
       "tab": "tools",
       "title": "Plugin",
