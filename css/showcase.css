@@ -149,7 +149,7 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: clamp(24px, 4vw, 64px);
 }
-[data-layout="benefits"] h4 { flex-direction: column; font-size: clamp(20px, 1.6vw, 23px); }
+[data-layout="benefits"] h4 { flex-direction: column; font-size: clamp(20px, 1.6vw, 23px); text-wrap: balance; }
 [data-layout="benefits"] h4 span { display: flex; align-items: center; gap: 12px; width: 100%; }
 [data-layout="benefits"] h4 span::after { content: ""; flex: 1; height: 1px; background: #ffffff24; }
 [data-layout="rows"] .feature {
