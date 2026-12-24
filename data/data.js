@@ -351,19 +351,14 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "찾기 쉬운 단축키\n하나의 긴 목록을 도구, 레이어, 마스크 등으로 나눴습니다. 명령 이름이 기억나면 검색하고, 이름이 낯설면 분류를 따라가며 원하는 키를 지정할 수 있습니다."
+          "text": "벡터와 이미지의 다양한 효과 적용\n다른 툴에서 사용되었던 기능을 Art Desk 하나로 모두 사용할 수 있게 하였습니다."
         },
         {
           "type": "image",
-          "src": "tools/artdesk/refined-shortcuts.png",
-          "alt": "기능별 분류와 전체 명령 검색을 추가한 단축키 설정 창",
-          "width": 3838,
-          "height": 2084,
-          "previewFocus": {
-            "x": 50,
-            "y": 50,
-            "zoom": 1.8
-          }
+          "src": "tools/artdesk/refined-vector-image-effects.gif",
+          "alt": "Art Desk에서 벡터 원을 방사형으로 반복 배치하고 나무 이미지에 가우시안 흐림 효과를 적용하는 과정",
+          "width": 2402,
+          "height": 1500
         },
         {
           "type": "text",
