@@ -239,130 +239,6 @@ window.PORTFOLIO = {
       ]
     },
     {
-      "id": "tool-beyound",
-      "tab": "tools",
-      "title": "Beyound",
-      "year": "2026",
-      "cover": "tools/beyound/cover.svg?v=2",
-      "page": "tools/beyound/",
-      "heroKicker": "UI/UX Design Prototyping tool",
-      "layout": "showcase",
-      "blocks": [
-        {
-          "type": "text",
-          "text": "Figma에서 화면을 만들고 ProtoPie에서 움직임을 붙이면서 느낀 불편함에서 출발했습니다. 두 작업을 한곳에서 이어가고 싶었고, 그 뜻을 담은 Beyond에 U를 더해 YOU, 만드는 사람을 이름 안에 담았습니다."
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "rows",
-          "kicker": "Familiar Features",
-          "text": "우리에게 익숙한 기능"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "UI 디자인과 컴포넌트\nHUD와 메뉴에 쓸 아이콘을 디자인하고 컴포넌트로 만듭니다. 여러 화면에 배치한 아이콘도 원본을 수정하면 함께 바뀝니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-01.png",
-          "alt": "HUD와 메뉴 아이콘을 컴포넌트로 정리한 Beyound 디자인 캔버스",
-          "width": 1916,
-          "height": 1026
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "공용 라이브러리\n기본 색상과 아이템 등급별 색상에 이름을 붙여 변수로 저장합니다. 컴포넌트와 색상 변수를 라이브러리로 묶어 다른 작업에서도 꺼내 쓸 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-02.png",
-          "alt": "기본 색상과 등급별 색상을 이름과 색상값으로 관리하는 로컬 변수 창",
-          "width": 1919,
-          "height": 1031
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "rows",
-          "kicker": "Enhanced Features",
-          "text": "더 보강된 기능"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "모서리 모양 옵션\n같은 사각형의 모서리를 둥글게 다듬거나 사선으로 깎을 수 있습니다. 버튼을 다시 그리지 않고도 여러 형태를 비교할 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-03.gif",
-          "alt": "사각형의 모서리 반경과 모양을 바꾸는 과정"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "틴트 컬러\n빛이 번지는 이미지에 틴트를 적용해 밝기와 투명도 차이를 살리면서 색을 바꿉니다. 같은 효과를 버튼 상태에 따라 다른 색으로 표현할 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-04.gif",
-          "alt": "틴트와 일반 혼합 모드를 전환해 붉은빛의 번짐을 비교하는 화면"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "이미지를 벡터로 변환\n이미지의 윤곽을 따라 벡터 경로를 만듭니다. 미리보기에서 변환 결과를 확인한 뒤, 필요한 지점만 선택해 곡선을 다듬을 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-05.gif",
-          "alt": "버튼 이미지를 벡터로 변환한 뒤 윤곽의 편집점을 확인하는 과정"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "벡터와 이미지 슬라이서\n늘어날 부분을 가이드로 지정하면 버튼 너비를 바꿔도 둥근 테두리와 모서리 장식이 유지됩니다. 벡터와 이미지에 같은 방식으로 적용할 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-06.gif",
-          "alt": "벡터와 이미지 버튼에 슬라이스 가이드를 설정하고 가로로 늘리는 과정"
-        },
-        {
-          "type": "text",
-          "feature": true,
-          "text": "Quad Distort\n네 꼭짓점을 따로 움직여 기울기와 원근감을 조절합니다. 한쪽이 좁아지는 버튼이나 비스듬한 패널도 기존 도형에서 바로 만들 수 있습니다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-07.gif",
-          "alt": "Quad Distort로 버튼의 네 꼭짓점을 움직여 형태를 변형하는 과정"
-        },
-        {
-          "type": "text",
-          "section": true,
-          "layout": "preview",
-          "kicker": "Prototype Preview",
-          "text": "프로토타입 미리보기"
-        },
-        {
-          "type": "text",
-          "text": "각종 트리거를 사용하여 작동 프로토타입을 제작할 수 있다."
-        },
-        {
-          "type": "image",
-          "src": "tools/beyound/beyound-08.gif",
-          "alt": "Beyound 타임라인에서 설정한 퀘스트 화면을 미리보기로 실행하는 모습"
-        }
-      ],
-      "usedTools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
       "id": "tool-artdesk",
       "tab": "tools",
       "title": "Art Desk",
@@ -532,6 +408,130 @@ window.PORTFOLIO = {
           "type": "text",
           "feature": true,
           "text": "전혀 스마트하지 않았던 스마트 오브젝트 보강\nPhotoshop에서 스마트 오브젝트와 라이브러리의 원본을 관리하고 업데이트하는 과정이 번거로웠습니다. 그래서 레이어를 컴포넌트로 등록하고 필요한 곳마다 인스턴스로 불러와 쓸 수 있게 했습니다."
+        }
+      ],
+      "usedTools": [
+        "claude",
+        "codex"
+      ]
+    },
+    {
+      "id": "tool-beyound",
+      "tab": "tools",
+      "title": "Beyound",
+      "year": "2026",
+      "cover": "tools/beyound/cover.svg?v=2",
+      "page": "tools/beyound/",
+      "heroKicker": "UI/UX Design Prototyping tool",
+      "layout": "showcase",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Figma에서 화면을 만들고 ProtoPie에서 움직임을 붙이면서 느낀 불편함에서 출발했습니다. 두 작업을 한곳에서 이어가고 싶었고, 그 뜻을 담은 Beyond에 U를 더해 YOU, 만드는 사람을 이름 안에 담았습니다."
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "rows",
+          "kicker": "Familiar Features",
+          "text": "우리에게 익숙한 기능"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "UI 디자인과 컴포넌트\nHUD와 메뉴에 쓸 아이콘을 디자인하고 컴포넌트로 만듭니다. 여러 화면에 배치한 아이콘도 원본을 수정하면 함께 바뀝니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-01.png",
+          "alt": "HUD와 메뉴 아이콘을 컴포넌트로 정리한 Beyound 디자인 캔버스",
+          "width": 1916,
+          "height": 1026
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "공용 라이브러리\n기본 색상과 아이템 등급별 색상에 이름을 붙여 변수로 저장합니다. 컴포넌트와 색상 변수를 라이브러리로 묶어 다른 작업에서도 꺼내 쓸 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-02.png",
+          "alt": "기본 색상과 등급별 색상을 이름과 색상값으로 관리하는 로컬 변수 창",
+          "width": 1919,
+          "height": 1031
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "rows",
+          "kicker": "Enhanced Features",
+          "text": "더 보강된 기능"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "모서리 모양 옵션\n같은 사각형의 모서리를 둥글게 다듬거나 사선으로 깎을 수 있습니다. 버튼을 다시 그리지 않고도 여러 형태를 비교할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-03.gif",
+          "alt": "사각형의 모서리 반경과 모양을 바꾸는 과정"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "틴트 컬러\n빛이 번지는 이미지에 틴트를 적용해 밝기와 투명도 차이를 살리면서 색을 바꿉니다. 같은 효과를 버튼 상태에 따라 다른 색으로 표현할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-04.gif",
+          "alt": "틴트와 일반 혼합 모드를 전환해 붉은빛의 번짐을 비교하는 화면"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "이미지를 벡터로 변환\n이미지의 윤곽을 따라 벡터 경로를 만듭니다. 미리보기에서 변환 결과를 확인한 뒤, 필요한 지점만 선택해 곡선을 다듬을 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-05.gif",
+          "alt": "버튼 이미지를 벡터로 변환한 뒤 윤곽의 편집점을 확인하는 과정"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "벡터와 이미지 슬라이서\n늘어날 부분을 가이드로 지정하면 버튼 너비를 바꿔도 둥근 테두리와 모서리 장식이 유지됩니다. 벡터와 이미지에 같은 방식으로 적용할 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-06.gif",
+          "alt": "벡터와 이미지 버튼에 슬라이스 가이드를 설정하고 가로로 늘리는 과정"
+        },
+        {
+          "type": "text",
+          "feature": true,
+          "text": "Quad Distort\n네 꼭짓점을 따로 움직여 기울기와 원근감을 조절합니다. 한쪽이 좁아지는 버튼이나 비스듬한 패널도 기존 도형에서 바로 만들 수 있습니다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-07.gif",
+          "alt": "Quad Distort로 버튼의 네 꼭짓점을 움직여 형태를 변형하는 과정"
+        },
+        {
+          "type": "text",
+          "section": true,
+          "layout": "preview",
+          "kicker": "Prototype Preview",
+          "text": "프로토타입 미리보기"
+        },
+        {
+          "type": "text",
+          "text": "각종 트리거를 사용하여 작동 프로토타입을 제작할 수 있다."
+        },
+        {
+          "type": "image",
+          "src": "tools/beyound/beyound-08.gif",
+          "alt": "Beyound 타임라인에서 설정한 퀘스트 화면을 미리보기로 실행하는 모습"
         }
       ],
       "usedTools": [
