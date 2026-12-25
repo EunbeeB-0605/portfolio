@@ -363,19 +363,14 @@ window.PORTFOLIO = {
         {
           "type": "text",
           "feature": true,
-          "text": "적용 전 필터 미리보기\n반경만 입력하던 가우시안 흐림 창에 미리보기를 더했습니다. 나무의 잎처럼 작은 디테일이 얼마나 남는지 확대해서 보고, 원본과 비교한 뒤 적용할 수 있습니다."
+          "text": "오토 레이아웃 프레임\n게임 에디터에서 쓰던 가로·세로·그리드 프레임을 Art Desk에도 추가했습니다. 메뉴 버튼이나 인벤토리 슬롯처럼 반복되는 UI 요소를 자동으로 정렬하고, 요소 사이의 간격을 한 번에 조절할 수 있습니다."
         },
         {
           "type": "image",
-          "src": "tools/artdesk/refined-filter.png",
-          "alt": "나무 그림의 원본과 흐림 효과를 비교할 수 있는 확대 미리보기와 반경 슬라이더",
-          "width": 3840,
-          "height": 2085,
-          "previewFocus": {
-            "x": 63,
-            "y": 62,
-            "zoom": 2.08
-          }
+          "src": "tools/artdesk/refined-auto-layout.gif",
+          "alt": "Art Desk에서 파란 사각형을 가로·세로·그리드 프레임에 자동으로 정렬하고 3열 그리드의 간격을 조절하는 과정",
+          "width": 2402,
+          "height": 1500
         },
         {
           "type": "text",
